@@ -20,7 +20,8 @@ for key, want in fz["thresholds"].items():
         if a != b:
             bad.append(f"{key} {name}: frozen {a} vs final {b}")
 cal_rows = [l for l in (root / "demo" / "results" / "scores.csv").read_text().splitlines()[1:] if ",calibrate," in l]
-cal_hash = hashlib.sha256(("\n".join(["id,split,label,p,status"] + sorted(cal_rows)) + "\n").encode()).hexdigest()
+# scores.csv is written by the csv module, which ends lines with \r\n
+cal_hash = hashlib.sha256(("\r\n".join(["id,split,label,p,status"] + sorted(cal_rows)) + "\r\n").encode()).hexdigest()
 if cal_hash != fz["scores_sha256"]:
     bad.append(f"calibration scores changed: frozen {fz['scores_sha256']} vs now {cal_hash}")
 print("frozen thresholds and calibration scores match" if not bad else "\n".join(bad))
