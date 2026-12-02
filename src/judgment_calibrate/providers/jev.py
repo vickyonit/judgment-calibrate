@@ -99,6 +99,7 @@ class JevProvider:
                         return Answer(error={"kind": "bad_json", "status": 200}, attempts=attempt)
                     ans = self._parse(data, question)
                     ans.attempts = attempt
+                    ans.request_id = {k.lower(): v for k, v in headers.items()}.get("x-typesafe-request-id")
                     return ans
                 if status in (401, 403):
                     return Answer(error={"kind": "auth", "status": status}, attempts=attempt)

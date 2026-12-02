@@ -17,6 +17,7 @@ class Answer:
     error: dict | None = None           # {"kind": ..., "status": ...}; never a body or case text
     attempts: int = 1
     response_keys: list[str] | None = None
+    request_id: str | None = None       # x-typesafe-request-id header, useful when asking the vendor about a call
 
 
 class Provider(Protocol):

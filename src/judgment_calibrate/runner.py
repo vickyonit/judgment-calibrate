@@ -40,10 +40,16 @@ def ledger_append(usd: float, out_dir: Path, path: Path | None = None) -> None:
                             "run_dir": str(out_dir), "usd": round(usd, 10)}) + "\n")
 
 
+# Measured at G1 (2026-12-02, 100 requests): mean 384 input tokens per request, where
+# characters / 4 for the text plus the question wording came to about 150. The rest is
+# provider-side wrapping, so the fixed overhead is set from that measurement.
+OVERHEAD_TOKENS = 230
+
+
 def estimate_tokens(text: str, cfg: Config) -> int:
-    """No tokenizer: characters / 4, plus the question wording, plus a small fixed overhead."""
+    """No tokenizer: characters / 4, plus the question wording, plus the measured fixed overhead."""
     q = json.dumps(cfg.question.wire(), ensure_ascii=False)
-    return math.ceil(len(text) / 4) + math.ceil(len(q) / 4) + 30
+    return math.ceil(len(text) / 4) + math.ceil(len(q) / 4) + OVERHEAD_TOKENS
 
 
 @dataclass
@@ -80,15 +86,18 @@ def run_cases(cases: list[Case], cfg: Config, provider, cache: Cache, out_dir: P
 
     reserved = 0.0
     spent = 0.0
+    max_actual = 0.0   # largest real cost seen so far; reservations never go below it
     inflight: dict = {}
     idx = 0
     pool = ThreadPoolExecutor(max_workers=cfg.concurrency)
     try:
         while idx < len(pending) or inflight:
             # dispatch while capacity and budget allow
-            while idx < len(pending) and len(inflight) < cfg.concurrency and not res.stop_reason:
+            # One warm-up request first, so the real per-request cost is known before a burst is dispatched.
+            width = cfg.concurrency if max_actual > 0 else 1
+            while idx < len(pending) and len(inflight) < width and not res.stop_reason:
                 k, text, ids = pending[idx]
-                est = estimate_tokens(text, cfg) * price
+                est = max(estimate_tokens(text, cfg) * price, max_actual)
                 if already + spent + reserved + est > cfg.total_cap_usd:
                     res.stop_reason = "total_cap"
                     break
@@ -113,12 +122,14 @@ def run_cases(cases: list[Case], cfg: Config, provider, cache: Cache, out_dir: P
                 cost = (ans.input_tokens * price) if ans.input_tokens is not None else (
                     est if ans.error is None else 0.0)
                 spent += cost
+                if ans.input_tokens is not None:
+                    max_actual = max(max_actual, cost)
                 res.attempts_extra += max(0, ans.attempts - 1)
                 if ans.error is None:
                     cache.append({"key": k, "ids": ids[:50], "status": "ok", "p": ans.p_yes,
                                   "model": ans.model_resolved, "answer": ans.answer,
                                   "usage": {"input_tokens": ans.input_tokens, "output_tokens": ans.output_tokens},
-                                  "response_keys": ans.response_keys})
+                                  "response_keys": ans.response_keys, "request_id": ans.request_id})
                     res.ok += len(ids)
                     if ans.model_resolved:
                         res.models_seen.add(ans.model_resolved)

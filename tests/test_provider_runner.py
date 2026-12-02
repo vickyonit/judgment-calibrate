@@ -29,6 +29,11 @@ def test_success_and_request_shape(mock_factory):
     assert a.answer == {"type": "noul", "noul": 0.42}
 
 
+def test_request_id_header_is_captured(mock_factory):
+    m = mock_factory(lambda b, k, h: (200, ok_response(b, 0.3), {"x-typesafe-request-id": "req_abc"}))
+    assert provider(m.url).ask("x", Q).request_id == "req_abc"
+
+
 def test_429_then_success_honours_retry_after(mock_factory):
     sleeps = []
     m = mock_factory(lambda b, k, h: (429, {"detail": "slow"}, {"Retry-After": "2"}) if k == 1 else (200, ok_response(b, 0.1), {}))
@@ -140,17 +145,21 @@ def test_cache_does_not_store_case_text_or_key(mock_factory, tmp_path):
 
 
 def test_spend_cap_no_overshoot_with_concurrency(mock_factory, tmp_path, ledger):
-    m = mock_factory(lambda b, k, h: (200, ok_response(b, 0.1), {}))
-    # each request: ~ (len/4 + question + 30) tokens ~ 60 tokens ~ $2.5e-6; cap allows ~ 3
-    cfg = cfg_for(m.url, concurrency=8, max_spend_usd=8e-6)
+    def fn(b, k, h):
+        r = ok_response(b, 0.1)
+        r["usage"]["input_tokens"] = 380   # realistic: measured mean at G1 was 384
+        return 200, r, {}
+    m = mock_factory(fn)
+    # about 380 tokens x $0.042/M = 1.6e-5 per request; a 5e-5 cap allows only a few
+    cfg = cfg_for(m.url, concurrency=8, max_spend_usd=5e-5)
     cs = cases(40)
     out = tmp_path / "o"; out.mkdir()
     r = run_cases(cs, cfg, provider(m.url), Cache(out / "r.jsonl"), out)
     assert r.stop_reason == "cap"
     assert 0 < r.ok < 40
-    assert r.spent_usd <= 8e-6
+    assert r.spent_usd <= 5e-5
     assert m.calls == r.ok
-    assert ledger_total() == r.spent_usd or abs(ledger_total() - r.spent_usd) < 1e-9
+    assert abs(ledger_total() - r.spent_usd) < 1e-9
 
 
 def test_total_cap_uses_ledger(mock_factory, tmp_path, ledger):
