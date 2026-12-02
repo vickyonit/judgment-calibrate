@@ -1,0 +1,12 @@
+# secrets and local state
+.env
+.env.*
+*.key
+out/
+.cache/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
+dist/
+build/

@@ -1,0 +1,18 @@
+judgment-calibrate
+Copyright 2026 Vignesh Rajendran
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party data used in the demo and examples
+----------------------------------------------
+BANKING77 (PolyAI), "Efficient Intent Detection with Dual Sentence Encoders", Casanueva et al., 2020.
+https://arxiv.org/abs/2003.04807
+Source: https://github.com/PolyAI-LDN/task-specific-datasets (banking_data/train.csv, banking_data/test.csv)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+The license text is in the source repository's LICENSE file (checked 2026-12-02).
+Changes made: texts are copied unmodified; we add a binary label derived from the intent, a split column and a new id.
+
+Files as downloaded on 2026-12-02:
+  train.csv  10,003 rows  sha256 b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b
+  test.csv    3,080 rows  sha256 d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d
+Checked 2026-12-02: 77 intents; test has exactly 40 rows per intent; the smallest train intent
+(contactless_not_working) has 35 rows; no exact text appears in both train and test.
