@@ -1,0 +1,32 @@
+{
+  "base_url": "https://api.typesafe.ai/v1/systemone",
+  "cases_selected": 2310,
+  "config_sha256": "bf371af711ed90d4c252c78eb9a95e5310a97ca58b859ce7961b0328d97ab572",
+  "cumulative_spend_usd": 0.038611,
+  "failed": 0,
+  "finished_utc": "2026-12-02T06:34:01Z",
+  "from_cache": 0,
+  "git_commit": "366deee66c83feda03d9a931c38031159040f8c9",
+  "model_requested": "jev-1.14.0",
+  "models_returned": [
+    "jev-1.14.0"
+  ],
+  "not_run": 0,
+  "question": {
+    "criteria": {
+      "false": "Anything else, including lost cards, failed or pending payments, fees, exchange rates, refunds and general questions.",
+      "true": "The customer reports a payment, withdrawal or direct debit they did not make or authorise, or says their card or account details have been compromised or used by someone else."
+    },
+    "instructions": "Is the customer saying that money was taken from their account, or that their card or account was used or accessed, without their knowledge or permission?",
+    "name": "reports_unauthorized",
+    "type": "noul"
+  },
+  "retried_attempts": 0,
+  "scored_ok": 2310,
+  "seconds": 86.0,
+  "seed": 20261202,
+  "spent_usd_this_run": 0.036999,
+  "stop_reason": null,
+  "tool": "judgment-calibrate",
+  "version": "0.1.0"
+}

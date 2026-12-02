@@ -1,0 +1,60 @@
+{
+  "analysis_code_commit": "40cf7e5",
+  "calibration": {
+    "negatives": 2190,
+    "positives": 120,
+    "scored": 2310
+  },
+  "scores_sha256": "b4faaf32d1f837adb7bccf96c1b26afa01b3bf8fa9922ee801641b1654dff4c2",
+  "seed": 20261202,
+  "thresholds": {
+    "15:1": {
+      "bootstrap_range": [
+        0.135,
+        0.295
+      ],
+      "cost_implied": 0.0625,
+      "data_based": 0.165,
+      "near_optimal_band": [
+        0.11499999999999999,
+        0.20500000000000002
+      ]
+    },
+    "1:1": {
+      "bootstrap_range": [
+        0.45499999999999996,
+        0.805
+      ],
+      "cost_implied": 0.5,
+      "data_based": 0.6,
+      "near_optimal_band": [
+        0.415,
+        0.805
+      ]
+    },
+    "50:1": {
+      "bootstrap_range": [
+        0.055,
+        0.175
+      ],
+      "cost_implied": 0.0196078431372549,
+      "data_based": 0.065,
+      "near_optimal_band": [
+        0.055,
+        0.08499999999999999
+      ]
+    },
+    "5:1": {
+      "bootstrap_range": [
+        0.165,
+        0.5006249999999965
+      ],
+      "cost_implied": 0.16666666666666666,
+      "data_based": 0.295,
+      "near_optimal_band": [
+        0.155,
+        0.5
+      ]
+    }
+  }
+}
