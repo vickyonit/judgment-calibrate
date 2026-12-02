@@ -84,13 +84,15 @@ The G1 smoke test re-checks each item against a real response before anything de
 - No published numeric rate limit. A third-party paper ran about 1,100 requests per minute at 32 concurrent connections.
 - Context: 64k per request, 32k per question.
 
-**Unverified; G1 must settle each and the build stops if a blocker:**
-- U1. A real `noul` response matches the documented shape. (Blocker.)
-- U2. Determinism: 5 cases, 20 repeats each. If responses vary, the finding is stated as conditional on the cached draw and the spread is reported in the README limits.
-- U3. Whether `Retry-After` is sent on 429.
-- U4. Whether any response is a refusal-like or odd shape, and for which kinds of text. Anything not matching is recorded as an error and never converted to a number.
-- U5. Latency and a safe concurrency level.
-- U6. That the response does not echo `state` (case text), which affects what the cache may keep.
+**G1 results (2026-12-02, live, `jev-1.14.0`; details in `demo/RUN.md`):**
+- U1 settled: a real `noul` response matches the documented shape (`model`, `answers.<name>.{type, noul}`, `usage`). Not a blocker.
+- U2 settled, and it matters: **responses are not deterministic.** The same input returned up to 6 distinct values (spread 0.05 on mid-range cases, 0 to 0.01 on clear ones). Probabilities are multiples of 0.01. The finding is therefore conditional on the cached draw, and the report must say so.
+- U3 not observed: no 429 in 200 live calls, so `Retry-After` was never seen.
+- U4 not observed: 0 failures and 0 odd shapes in 200 calls.
+- U5 settled: median latency 0.29 s, p95 0.40 s; concurrency 8 ran 100 requests in 3.9 s with no rate limiting.
+- U6 settled: the response does not echo the case text.
+- Extra: the response carries an undocumented `x-typesafe-request-id` header, now stored in the cache.
+- Extra: real input is about 384 tokens per request, about 2.5x the first estimate, because of provider-side wrapping. The estimator now includes a measured fixed overhead.
 
 ## 4. Architecture
 
