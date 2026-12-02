@@ -26,7 +26,7 @@ Full write-up: [`demo/FINDING.md`](demo/FINDING.md). Run record: [`demo/RUN.md`]
 
 ![Reliability, equal-mass bins](demo/results/report/reliability_equal_mass.svg)
 
-Reproduce it with no API key and no network (about 30 seconds):
+Reproduce it with no API key and no network (a few seconds):
 
 ```bash
 judgment-calibrate report --scores demo/results/scores.csv --config demo/config.toml --out report

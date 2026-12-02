@@ -1,6 +1,6 @@
 # judgment-calibrate: implementation plan (v3)
 
-Status: revised after three independent review passes. No code exists yet. Nothing is published, pushed or posted.
+Status: implemented through the demo run (2026-12-02). Gates G1, G2a and G2b were approved and used. Waiting on G2c (live run of examples/) and G3 (publish). Nothing is pushed or posted.
 Owner: Vignesh. Plan date: 2026-12-02. Name: `judgment-calibrate` (D1, settled).
 
 ## 0. Goal and test of done
