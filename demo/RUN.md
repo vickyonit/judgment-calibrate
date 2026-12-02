@@ -51,3 +51,12 @@ None. The analysis code, wording, splits, costs and thresholds are as committed.
 3. **Sensitivity** (`scripts/sensitivity.py`, output in `demo/results/sensitivity_plus_lost_or_stolen/`, no new model calls): counting `lost_or_stolen_card` as positive (5 intents; 150 calibration and 200 test positives),
    thresholds re-chosen on the calibration split. Result at 15:1: data-based 0.085, cost-implied 0.0625 inside the near-optimal band, held-out cost 163.0 versus 184.1 per 1,000,
    nested bootstrap range of the difference -46.4 to +31.2 (includes 0). ECE is still above the noise floor (0.0286 versus 0.0104).
+
+## G2c: live check of the README path (2026-12-02, approved by the owner)
+
+Fresh clone, new virtualenv, `examples/unauthorized.toml` with `examples/sample.csv` (1,600 train rows disjoint from the demo splits; 800 calibration and 800 test, 40 positive in each).
+Clone to finished report: 66 s (6 s setup, 57 s for 1,600 requests, a few seconds for the report). 1,600 scored, 0 failed, $0.0257 (the estimate was $0.0253).
+The report carried the "only 40 positives" warning. On this small disjoint sample the data-based threshold was 0.145 (bootstrap range 0.135 to 0.405) and the cost-implied threshold 0.0625 was outside the near-optimal band.
+This is a smoke test of the tool, not a replication of the finding, and it is not used in any claim.
+Exact-value key scan (counts only, key never printed): 0 matches in the full git history, tracked files, demo/, examples/, the dev and cache outputs, the G2c clone outputs and the spend ledger.
+Cumulative spend: about $0.115 of the $1.00 cap.
