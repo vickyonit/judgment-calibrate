@@ -1,0 +1,1602 @@
+id,text,label,split
+train-00001,What can I do if my card still hasn't arrived after 2 weeks?,false,calibrate
+train-00006,Do you have info about the card on delivery?,false,test
+train-00010,Why has my new card still not come?,false,test
+train-00022,Have you sent out my card yet?,false,test
+train-00023,My card isn't here yet.,false,calibrate
+train-00024,where is my new card?,false,test
+train-00027,When will I recieve my new card?,false,test
+train-00029,What is the expected delivery date for my card?,false,test
+train-00039,My card still hasn't been delivered,false,calibrate
+train-00045,I'm still waiting for my new card.,false,calibrate
+train-00055,What's the reason my new card hasn't come?,false,calibrate
+train-00057,I don't have my card after 1 week. What are my next steps?,false,calibrate
+train-00072,How can I see the progress of delivery of the card that was sent?,false,test
+train-00078,My card hasn't arrived in the mail yet. I ordered it two weeks ago. What can I do?,false,calibrate
+train-00079,maximum how many days get the courier?,false,calibrate
+train-00094,Could I get tracking on the card?,false,test
+train-00099,Is there a tracking number for the card?,false,calibrate
+train-00106,My card hasn't came in the mail yet?,false,calibrate
+train-00108,Is it possible for me to track the card is was mailed to me?,false,test
+train-00110,I was issued a card about a week ago. why hasn't it come in yet?,false,calibrate
+train-00111,Can you please tell me where my card is? I ordered it 2 weeks ago!,false,test
+train-00117,Is my new bank card on the way and is there a way to track it?,false,test
+train-00128,Is it possible to track the card you sent me?,false,calibrate
+train-00142,My new card isn't here and it was issued a week ago.,false,calibrate
+train-00150,"My card still hasn't arrived after two weeks, now what?",false,test
+train-00154,I was able to find my card. How to I go about putting it into my app?,false,test
+train-00164,I found my old card. Can I link it back into the app?,false,test
+train-00165,"Show me how to link the new card,",false,calibrate
+train-00175,Can I reactivate a card?,false,calibrate
+train-00176,I would like to reactivate a card and wondered if that could be done?,false,calibrate
+train-00178,How do I link an existing card?,false,test
+train-00180,"The card I thought was lost was just in my jacket, so can I reactivate it since I found it this morning?",false,calibrate
+train-00194,Help me figure out how to link the new card.,false,calibrate
+train-00197,Is there a way to link the card i just got?,false,calibrate
+train-00206,how do I link an old card?,false,calibrate
+train-00211,What do I need to do to link my new card for my account?,false,test
+train-00232,Where in the app do I go to make my new card show up?,false,calibrate
+train-00236,"I want to reactivate my card, I thought I had lost it but found it again in my jacket this morning.",false,test
+train-00243,"Could I reactivate my card please, I couldn't find it but it turns out it was in my jacket pocket.",false,calibrate
+train-00253,I deactivated my card but would like to reactivate it.,false,test
+train-00261,help me link my card,false,calibrate
+train-00264,I found my card! Can I link it back into the app?,false,calibrate
+train-00271,Is it possible to reactivate the card I thought I lost but found this morning in my jacket?,false,test
+train-00281,"I just received a new card, where do I go to link it to my account?",false,test
+train-00297,How is the exchange rate doing?,false,test
+train-00305,Where can I find your exchange rates?,false,calibrate
+train-00312,What's the foreign exchange rate I will receive?,false,test
+train-00315,What exchange rate will I receive?,false,calibrate
+train-00316,What is the basis of your exchange rates?,false,calibrate
+train-00317,How's the exchange rate?,false,calibrate
+train-00321,How is the exchange rate calculated?,false,test
+train-00324,What is the current exchange rate?,false,calibrate
+train-00333,How do you find the exchange rate?,false,test
+train-00348,Is there an exchange rate?,false,test
+train-00382,How do you do currency exchanges?,false,calibrate
+train-00386,Could you tell me what your exchange rates are?,false,test
+train-00391,I am travelling and I was wondering what your exchange rates are,false,test
+train-00396,where do you find your exchange rates?,false,calibrate
+train-00409,I think something went wrong with my exchange between Russian Ruble and UK pounds. I was overcharged during the swap.,false,test
+train-00412,The exchange rate you are using is bad.This can't be the official interbank exchange rate.,false,test
+train-00414,the exchange rate on my payment was wrong,false,calibrate
+train-00416,An incorrect exchange rate was applied to an item I bought.,false,calibrate
+train-00420,This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!,false,calibrate
+train-00421,After purchasing an item I noticed the exchange rate was incorrect.,false,calibrate
+train-00430,The exchange rate is incorrect for my payment.,false,test
+train-00431,The item i bought exchanged rate was incorrect.,false,calibrate
+train-00437,There was a problem with the exchange rate on a purchase.,false,test
+train-00443,This exchange rate on my purchase is wrong.,false,calibrate
+train-00449,You did not give me the correct exchange rate for an item that I bought.,false,calibrate
+train-00453,I bough an item and the exchange rate was incorrect.,false,calibrate
+train-00455,I question today's exchange rate for rubles into pounds. I was hoping for a better return.,false,calibrate
+train-00456,I feel as though I have been over charged for the exchange rate on my payment on last Saturday.,false,test
+train-00460,Your exchange rate was off.  I was charged extra on my payment that I made last Saturday.,false,calibrate
+train-00472,Does the fee for exchange change?,false,test
+train-00475,something is wrong with my exchange rate charge,false,test
+train-00476,Seems like the exchange rate for my payment last Saturday was wrong. I was charged extra.,false,test
+train-00484,I exchanged Russian rubles for British pounds today and got less than I expected. Was exchange rate correct?,false,calibrate
+train-00486,What do i do if the exchange rate was wrong for the item i bought overseas?,false,calibrate
+train-00494,The correct exchange rate wasn't given to me for an item I purchased.,false,calibrate
+train-00503,Why was I charged extra on my last UK pound to Russian ruble exchange?,false,test
+train-00504,The wrong exchange rate was used when I purchased an item.,false,test
+train-00508,I think the rate that was applied to my purchase using foreign currency is wrong. Help!,false,test
+train-00539,I don't think the charges made when I had currency exchanged are right.,false,test
+train-00552,Why is the exchange rate on my card payment different than I expected?,false,test
+train-00555,I purchased something abroad but the exchange rate is incorrect.,false,test
+train-00561,I purchased an item and the exchange rate was wrong,false,calibrate
+train-00562,Exchange rate on a purchase was incorrect,false,calibrate
+train-00563,"I'm going on a trip soon and I needed to convert my Russian ruble to UK pounds, but when I did, your company charged me above the exchange rate. Did you mess up my transaction?",false,test
+train-00570,Why on earth is the exchange rate so bad?   Can I get a rate closer to the actual interbank rate?,false,test
+train-00571,Why is there an extra fee on my statement?,false,test
+train-00579,What is the reason for the extra fee on my statement?,false,calibrate
+train-00583,I have no idea why there is a dollar that has been charged to my account.,false,test
+train-00586,Where did this extra €1 fee on my statement come from?,false,calibrate
+train-00592,Why is there an extra charge on my statement.,false,calibrate
+train-00593,"Hey, I got charged extra for some reason when I purchased an app. Is this a hidden fee or something? I don't think it's very cool.",false,test
+train-00603,Why is there an extra pound charge that is pending?,false,test
+train-00613,Why was I charged $1 in a transaction?,false,test
+train-00625,I got a €1 extra fee in my statement,false,test
+train-00628,"In my statement, I got a €1 extra fee.",false,calibrate
+train-00630,"On my statement, there is a strange 1£ charge that appears as pending. What's causing that? I haven't purchased anything that's just a pound.",false,test
+train-00637,Why has my card been charged an extra pound?,false,test
+train-00639,There is a  €1 fee on my account I didn't authorize,false,calibrate
+train-00643,When did I get a $1 extra fee on my statement?,false,test
+train-00647,I was overcharged a pound.,false,calibrate
+train-00655,Why did I get charged one pound seemingly randomly?,false,test
+train-00657,I am being charged a pound out of nowhere. What is this?,false,calibrate
+train-00659,Why did you guys charge me an extra €1?,false,test
+train-00663,Why is there a pending hold on one pound on my statement?,false,test
+train-00665,What is this $1 charge on my account?,false,test
+train-00666,There is a 1£ charge that appears as pending on my statement. What is that? I haven't purchased anything for a pound there.,false,calibrate
+train-00668,"There seems to be an additional charge of £1 on my statement, what is the reason for this?",false,calibrate
+train-00674,Can you tell me about why the account I have was charged an extra 1$,false,calibrate
+train-00683,How can I find out about an extra fee on my statement?,false,calibrate
+train-00687,What is this extra fee on my statement.,false,test
+train-00700,How come there is an extra fee on my statement?,false,test
+train-00709,My statement shows and extra 1$ that was charged to it and I would like to know why.,false,calibrate
+train-00710,"There is an extra $1 charge on my statement, why is that?",false,test
+train-00713,Why is there a fee added to my statement?,false,calibrate
+train-00735,Why is there a €1 charge on my statement?,false,test
+train-00740,I tried to get cash out of the ATM but it is taking too long,false,test
+train-00747,My account shows up as pending after I received cash from the ATM earlier.  How can this be still pending? I've got the cash already.,false,calibrate
+train-00751,"When I used one of the ATMs in the city centre today, I tried to take out some money, but for whatever reason, the machine declined my card. Just checked it out in my account and that amount is still showing as pending! Is there any way that you can cancel this transaction, because I did not receive any money whatsoever from the ATM",false,test
+train-00752,Why is the cash withdraw I made shown as pending?,false,test
+train-00764,I have withdrawn cash from the ATM but it is showing in my account as a pending transation. Why is this?,false,test
+train-00775,How long will my cash withdrawal take,false,test
+train-00792,What does it mean to have a pending cash withdrawal?,false,test
+train-00804,When will my cash withdrawal show/,false,test
+train-00806,Looking at my account I've noticed a charge that appears to still be in progress. I had attempted to get money out of the machine earlier but the machine seemed to have been broken. I never received my money so will you please look into this for me? I don't want to be charged for money I never actually received.,false,calibrate
+train-00807,What is a pending cash withdrawal?,false,test
+train-00817,How long will it take for my cash withdrawal to stop pending,false,calibrate
+train-00818,I'm concerned because my cash withdrawal is pending.,false,test
+train-00819,What is the reason my cash withdrawal is still pending?,false,calibrate
+train-00836,"I withdrew some cash, when is it going to show?",false,test
+train-00839,"my cash withdrawal is pending, why?",false,calibrate
+train-00845,Its been several days and my cash withdrawal is still pending. Why?,false,test
+train-00864,"I Withdrew cash from an ATM earlier but it shows up as pending in the app. How can this still be pending, I received the cash already?",false,calibrate
+train-00872,how long until a cash withdrawal will show on my account,false,test
+train-00876,my cash withdrawal has not come out of my account yet.,false,test
+train-00892,What fiat currencies can I use for holding and exchanging?,false,test
+train-00898,"What currencies can I not hold many in, if so what are they?",false,test
+train-00904,Are all fiat currencies supported?,false,calibrate
+train-00921,What types of fiduciary currencies are supported for tenure and exchange?,false,test
+train-00931,What kind of money can I hold?,false,calibrate
+train-00933,Is my country's currency supported by your system?,false,calibrate
+train-00942,How can I hold and exchange fiat currencies?,false,test
+train-00944,I would like for someone to tell me which fiat currencies that your company supports.,false,calibrate
+train-00945,Which currencies are allowed?,false,calibrate
+train-00956,What fiat currencies are used for exchange?,false,calibrate
+train-00961,Do you have a problem with EUR exchanges?,false,test
+train-00964,"In the exchange and holding, what fiat is allowed?",false,calibrate
+train-00970,"Do you hold money and if so, what currencies do you accept?",false,calibrate
+train-00975,What fiat currencies are used for holdings?,false,test
+train-00976,Which fiat currencies do you currently support? Will this change in this future?,false,test
+train-00977,Can you make exchanges using the EUR?,false,test
+train-00980,are multiple currencies acceptable?,false,test
+train-00983,Which fiat currencies are supported for holding and exchanging?,false,test
+train-01003,Which fiat currencies are supported?,false,calibrate
+train-01005,Can you tell me if I can hold money in several currencies?,false,test
+train-01017,"i am express delivering my card to the us, how long will that take",false,calibrate
+train-01027,how long does delivery take?,false,test
+train-01028,"To deliver to the US, how long will it take?",false,calibrate
+train-01039,How long does it take for deliver to the US?,false,test
+train-01045,how long should I expect to wait for my card to arrive?,false,test
+train-01049,Can you tell me when my card will arrive?,false,test
+train-01053,How long will it take to have my card mailed to me?,false,calibrate
+train-01056,I need my card as quick as possible,false,calibrate
+train-01060,Is there a specific date i can have it delivered?,false,calibrate
+train-01075,When will it get delivered?,false,calibrate
+train-01082,My card is needed soon,false,calibrate
+train-01083,What is the delivery time for US?,false,test
+train-01087,How long does it take to receive my card?,false,calibrate
+train-01090,Can you tell me how long it takes for a new card to come?,false,calibrate
+train-01100,How long does it take for a card to arrive?,false,calibrate
+train-01104,When can I expect to receive my card?,false,test
+train-01105,Are the delivery days flexible?  My schedule only allows me to be a available on specific dates.,false,calibrate
+train-01107,When can I expect my new card to get here?,false,calibrate
+train-01109,Can it be delivered on a certain date?,false,calibrate
+train-01121,I can't find the auto-top up option.,false,test
+train-01124,Can I have money transferred into my account at different intervals along my trip?,false,test
+train-01131,How low does the balance have to be before the system updates?,false,test
+train-01139,Can I auto top if I'm low on funds?,false,test
+train-01140,Tell me where I can find the auto top up feature and a little bit about it please.,false,calibrate
+train-01143,Can i set up an auto top-up?,false,calibrate
+train-01148,I want to set up an auto top-up,false,calibrate
+train-01152,I need to know the if there is a limit on the amount for auto top-up.,false,test
+train-01155,"If there isn't a lot of money left, will it automatically top-up money?",false,calibrate
+train-01159,Is there an auto top up feature?,false,calibrate
+train-01179,Will money be added automatically when necessary?,false,calibrate
+train-01185,"I am traveling, what can I do to set up auto top-up?",false,test
+train-01194,What's the limit for auto top-up?,false,calibrate
+train-01204,Can I auto top up multiple times?,false,calibrate
+train-01209,What is the maximum times I can auto top-up?,false,calibrate
+train-01217,What are the restrictions on auto top-up?,false,test
+train-01220,Can I top-up automatically?,false,calibrate
+train-01230,where can I find the auto-top up option?,false,test
+train-01250,My card was working but now it doesn't.,false,calibrate
+train-01254,What do I do if i accidentally broke my card?,false,test
+train-01256,"For a week now, I have tried to use my card and it is still not working.",false,test
+train-01260,Why won't my card work.,false,calibrate
+train-01264,My card seems to not be working at all.,false,calibrate
+train-01272,WHAT IS THE REASON FOR THAT,false,calibrate
+train-01277,What are ways to test why my card might not be working?,false,test
+train-01281,Why doesn't my card work for any transactions?,false,calibrate
+train-01284,What do I do if the machine rejects my card?,false,test
+train-01285,Something's wrong my card won't work.,false,test
+train-01288,My card hasn't been working when I try to use it.,false,test
+train-01302,Why is my card not working anymore?,false,test
+train-01306,Can I use app to reset PIN attempts?,false,calibrate
+train-01309,My card doesn't seem to work.,false,calibrate
+train-01324,Need help to get my card to work.,false,calibrate
+train-01331,Why won't my card accept any transactions?,false,calibrate
+train-01338,My card doesn't work when I use it.,false,test
+train-01341,How can I get my card to work?,false,calibrate
+train-01346,I need clarity on why my card is not working.,false,test
+train-01356,The card that I have isn't working. This is the physical card.,false,calibrate
+train-01361,What if I need to use GBP instead of USD?,false,test
+train-01365,How can I change USD to GBP?,false,calibrate
+train-01377,"Instead of GBP, how do I exchange for AUD?",false,calibrate
+train-01383,"With this app, will I be able to exchange currency?",false,test
+train-01394,I need to get some Euros for my holiday. Am I able to exchange some of my money?,false,test
+train-01407,How do I use the app to exchange currencies?,false,calibrate
+train-01411,Is there a way to make my money usable in another country?,false,test
+train-01422,Can I use this app to exchange between dollars and pounds?,false,calibrate
+train-01423,Will this app allow me to exchange currencies?,false,test
+train-01427,I need Australian dollars instead of UK currency.,false,calibrate
+train-01430,Will you tell me how to exchange USD for GBP in the app?,false,test
+train-01443,How do I make a currency exchange?,false,test
+train-01447,How can I exchange currencies in the app?,false,calibrate
+train-01454,how to exchange currencies,false,test
+train-01461,need to exchange currencies,false,test
+train-01462,How do I change to AUD from GBP?,false,calibrate
+train-01465,how can i exchange currencies,false,test
+train-01471,My plans may change so I may need to change from GBP to AUD.,false,test
+train-01493,My card is lost!  Please help me!,false,test
+train-01495,What should I do if I think my card was stolen?,false,test
+train-01505,"My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?",false,calibrate
+train-01511,My card is stolen.  Help!,false,test
+train-01526,I seem to have lost my card.,false,calibrate
+train-01529,I lost my card n need a new one.,false,test
+train-01530,My card has been lost / stolen,false,calibrate
+train-01532,Please help me.  My card is missing.,false,calibrate
+train-01555,My card was stolen last night.,false,calibrate
+train-01563,Is there any age limit?,false,test
+train-01564,We want to start a college fund for my daughter.,false,calibrate
+train-01566,Can I start an account for my kids?,false,test
+train-01567,How old does my daughter have to be to open an account?,false,calibrate
+train-01568,What is minimum age for an account?,false,test
+train-01569,What is needed for my daughter to open an account?,false,test
+train-01578,If I want my son to have his own account is that possible?,false,test
+train-01582,What is the age limit for an account?,false,calibrate
+train-01584,What is the appropriate age for my child to be able to open an account?,false,test
+train-01596,Could my daughter open an account?,false,calibrate
+train-01599,What are the age requirements for service?,false,test
+train-01600,I am 16 and just started working at McDonalds can I deposit my checks at your bank?,false,test
+train-01601,Is there a possibility to open an account for my sons and daughters?,false,calibrate
+train-01603,what is the age limit for opening a new account,false,calibrate
+train-01625,I want to open an account for my child.,false,test
+train-01629,How old do my kids need to be to use your service?,false,test
+train-01644,Would I be able to get an account for my child?,false,test
+train-01645,Can I get an account for my son?,false,calibrate
+train-01646,DO I have to be 18 to open an account?,false,test
+train-01652,How old do you need to be to have an account?,false,test
+train-01658,My daughter needs an acount.,false,test
+train-01662,Am I able to open an account for my children?,false,calibrate
+train-01673,Can I reset my PIN if it is blocked?,false,test
+train-01676,Can someone help me unblock my pin?,false,calibrate
+train-01678,I forgot my PIN and now it is blocked.,false,test
+train-01684,How can I unblock my PIN?,false,calibrate
+train-01685,When I was drunk I got my card stuck in your machine because i mis-typed my PIN. What do I need to do to get it restored?,false,calibrate
+train-01697,I tried entering my pin several times incorrectly. Why isn't my pin working?,false,calibrate
+train-01705,"I enetered the wrong information, I need my account unblocked How do I do that?",false,calibrate
+train-01715,"While I was drunk, I goofed my PIN number and your machine ate my card. How can I get it back?",false,test
+train-01721,"After putting in the wrong PIN too many times, I was blocked. Can you assist me in changing it?",false,calibrate
+train-01725,I managed to drunken block my card :(( Help!,false,test
+train-01731,Is there a way to reset my PIN?,false,calibrate
+train-01732,What do I do if I have exceeded all my PIN tries?,false,test
+train-01740,Where am I able to get my PIN unblocked?,false,calibrate
+train-01745,I entered my pin wrong  too many times.,false,calibrate
+train-01748,What if I type in the wrong PIN too many times?,false,calibrate
+train-01759,I have used all of my PIN tries. What should I do now?,false,calibrate
+train-01767,"I am blocked now because I entered the wrong pin, need help.",false,test
+train-01769,Too many times I entered the incorrect PIN.  How can I get my account unblocked?,false,test
+train-01777,I need a new PIN number.,false,test
+train-01778,Can you unblock my account?  I entered the PIN wrong.,false,calibrate
+train-01792,Why wasn't my contactless accepted at the metro?,false,calibrate
+train-01806,My contactless is non-functional.,false,calibrate
+train-01810,How can I fix my card if the contactless function didn't work this morning?,false,test
+train-01824,Can you tell me the cost of a transfer?,false,calibrate
+train-01829,Can I do a SWIFT transfer?,false,calibrate
+train-01834,Do you accept SWIFT transfers?,false,test
+train-01837,Will I be charged any fee for receiving money?,false,calibrate
+train-01838,Are there fees for receiving a SEPA transfer?,false,calibrate
+train-01860,how much will I be charged for making a transfer?,false,test
+train-01861,For topping-up is there a charge?,false,calibrate
+train-01862,Can I transfer money using the SWIFT service?,false,test
+train-01869,"If I were to do a transfer, what is the rate for that?",false,calibrate
+train-01873,What does it cost to receive a SEPA transfer?,false,test
+train-01885,What is the cost of a transfer?,false,calibrate
+train-01911,"I'd like to make a SEPA transfer to my account, but will I be charged?",false,test
+train-01915,How much would I be charged for a transfer?,false,calibrate
+train-01932,I have a top-up that's still pending and wanted to know about it.,false,test
+train-01933,"It is still pending, I am still waiting. Your system just shows my top-up as pending. What is happening?",false,calibrate
+train-01935,What if my top up doesn't go through?,false,test
+train-01936,"Sort your top up out please! It's been pending since an hour already, can you please make this go through asap I really need the money",false,calibrate
+train-01941,How long will my top-up stay pending?,false,calibrate
+train-01950,My top-up is taking a while to process!,false,test
+train-01952,My top-up funds aren't available yet.,false,test
+train-01958,My top up did not complete.,false,test
+train-01966,I've been waiting for a top up to come through for over an hour and I need the funds now.,false,calibrate
+train-01977,How long should I wait for top up go go through ?,false,calibrate
+train-01978,Top-up is loaded into the card and no update.,false,calibrate
+train-01979,My top-up seems to be pending for a long time?,false,test
+train-01995,Why hasn't my top up gone through?,false,test
+train-01997,My money hasn't been deposited yet. When will it be?,false,test
+train-02009,My top-up is still pending,false,test
+train-02010,My top up is still pending,false,test
+train-02028,I tried topping up for the first time today since I am a new customer. It doesn't appear that it's working. It has been pending for at least half an hour. Please take care of this.,false,test
+train-02040,It's been some time since refilled the top-up.,false,calibrate
+train-02046,How long does it take for a top up to be approved?,false,calibrate
+train-02050,Can you look into why my most recent top-up is showing as pending? I thought it was supposed to be instantaneous.,false,test
+train-02056,Problem with my top up going through,false,test
+train-02057,How do I know if my top-up went through?,false,test
+train-02065,How long will it take for my top up to work? It's still pending,false,calibrate
+train-02066,Isn't my top-up supposed to mean its complete?,false,test
+train-02069,Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money.,false,calibrate
+train-02071,I made a top up yesterday but it's still pending.,false,test
+train-02086,"I didn't want to make a transaction, I want to revert it",false,test
+train-02089,I would like help to revert a transaction I did this morning,false,test
+train-02107,I need to stop a transaction that I made.,false,test
+train-02117,Can you help me to quickly cancel a transaction I accidentally did to the wrong account?,false,test
+train-02118,"I don't think the transaction has gone through, so can I cancel a transfer?",false,calibrate
+train-02126,I need to cancel a transfer,false,test
+train-02131,If I make a mistake can I cancel the transaction?,false,calibrate
+train-02136,Who do I call to cancel a transfer?,false,test
+train-02142,I accidentally made a payment to a wrong account. What should I do?,false,calibrate
+train-02157,"I need you to stop the transfer I just started as soon as possible, I just realized it's not correct!",false,test
+train-02161,"Hi, I made a transfer yesterday that I need to reverse.  I need to put the money in a different account.",false,calibrate
+train-02163,I want to cancel a transaction.,false,calibrate
+train-02193,I would like to cancel a transfer,false,calibrate
+train-02195,How can I revert a transaction from this morning?,false,test
+train-02202,"Cancel my transfer, please.",false,test
+train-02221,What do I need to do to cancel a transaction?,false,calibrate
+train-02227,A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.,false,calibrate
+train-02232,"I wanted to transfer money to another account, but now I don't have to so I'd like to cancel said transfer. How can I do that?",false,test
+train-02236,Can I increase my top-up maximum?,false,test
+train-02239,Would I be able to top up as much as I can?,false,calibrate
+train-02242,How many top-ups am I allowed to do?,false,test
+train-02249,Tell me if there is a limit to top-up.,false,calibrate
+train-02253,Is there a limit to how much I can top-up?,false,test
+train-02261,I would like to know how much I can top-up.,false,calibrate
+train-02274,How many times can I make a top-up?,false,calibrate
+train-02277,What is the top-up limit for my card?,false,test
+train-02278,Tell me if there is a top-up limit.,false,calibrate
+train-02280,is there a limit to top up,false,calibrate
+train-02282,How can I information on my limit for top-ups?,false,test
+train-02286,Are there limits with top-up?,false,test
+train-02293,Can I create my own top-up limit?,false,test
+train-02297,What is the top-up limit?,false,calibrate
+train-02301,Is there a maximum for top-ups?,false,calibrate
+train-02310,Can I use as many top-ups as I want?,false,test
+train-02313,Can you tell me the limit for top ups?,false,test
+train-02318,How often can I top up my account?,false,test
+train-02324,what are limits to top up,false,calibrate
+train-02328,limits on top ups,false,test
+train-02332,my atm transaction was wrong,false,test
+train-02345,I tried to withdraw $100 but only got $20. What happened?,false,test
+train-02349,I got less money than I asked for.,false,test
+train-02356,How can I request cash back? The ATM just gave me the wrong amount that I've been charged though...,false,test
+train-02362,I'm at the ATM right now and it only allowed me to withdraw 10 pounds instead of my requested 30. What's going on? How can I fix this?,false,calibrate
+train-02364,How can I request cash back? The ATM gave me the wrong amount that I've been charged though...,false,test
+train-02371,I tried taking out 30 pounds from the ATM just now and it only gave me 10. Why would it do that? I need the 30 pounds now!,false,test
+train-02376,I received the wrong amount of cash back,false,calibrate
+train-02394,I received a different amount of cash than what I entered.,false,test
+train-02405,"I took out cash from the ATM, but something must have went wrong, My account shows the correct amount of cash I took out, but the ATM didn't give me that amount. How do I get my money back?",false,test
+train-02408,I didn't receive the correct amount of cash,false,calibrate
+train-02422,I tried to withdraw 40 pounds but only 20 came out. Did you steal my money?,false,test
+train-02428,I was not distributed all of cash that I requested,false,test
+train-02436,I did not get all the cash at ATM.,false,calibrate
+train-02447,i asked for 100 only got 80,false,test
+train-02450,"I withdrew money from an ATM today, and now my account is showing a different amount than what I withdrew. I checked the amount the ATM gave me, and it looks like it gave me the wrong amount of money. What is the best thin for me to do to get this fixed?",false,calibrate
+train-02452,I did not receive the right amount of cash.,false,test
+train-02457,What happened! I asked for 30 pounds at your ATM and only go 10. The machine lied about it too. It said I received the full 30 pounds. Someone better help me asap on this.,false,test
+train-02459,"I took out money, and didn't get all of it.",false,test
+train-02470,The cash I asked for still hasn't been received,false,calibrate
+train-02471,I wanted $100 but only got $20,false,calibrate
+train-02492,I asked for cash but I did not receive all the funds,false,test
+train-02494,I only got some of the cash I requested from the ATM,false,test
+train-02495,"I am at the ATM and tried to withdraw 30 pounds and it only gave me 10 pounds, what do I do?",false,calibrate
+train-02508,"I got less than what i asked for in the ATM, why?",false,calibrate
+train-02512,I received a fee I should not have.,false,test
+train-02514,Tell me why there is a fee for a card payment.,false,test
+train-02525,What are the reasons to be charged a fee on card payments?,false,test
+train-02535,Why are you charging me fees for using my card?,false,test
+train-02538,Let me know when I get charged extra for payments. I saw on the app a fee I wasn't forewarned about.,false,calibrate
+train-02542,I'm being charged for using my card!,false,calibrate
+train-02546,Is there a fee for paying by card?,false,test
+train-02547,Who charged me a fee for paying by card?,false,test
+train-02571,"I am tired of getting charged fees, and I have no idea why, please let me know what/when you charge fees for.",false,calibrate
+train-02578,I have been charged a fee that I didn't know about. Why have you charged me extra for card payments?,false,test
+train-02589,Why was there an extra charge because I used my card to pay?,false,test
+train-02590,Why do I have to pay extra for using my card?,false,test
+train-02591,"Unbeknownst to me, there was an additional charge on my prior transaction. A notification of sorts should be required and explained before future payments are made.",false,calibrate
+train-02596,I have a fee and I don't know why,false,test
+train-02597,I was mistakenly charged a fee for using my card.,false,test
+train-02611,I paid with my card and I was charged a fee,false,test
+train-02617,Why was I charged extra when paying with card?,false,calibrate
+train-02629,I paid with card and I was charged a fee,false,calibrate
+train-02635,Why was I charged extra using my card?,false,calibrate
+train-02638,"I see I was charged extra when I used the card.  I am not sure why, please tell me why.",false,calibrate
+train-02646,I don't think I should have been charged a fee to use my card.,false,test
+train-02650,I see a fee that I think was charged because I paid by card.,false,calibrate
+train-02654,Please tell my why I was charged a fee for using my card?,false,calibrate
+train-02655,How can I check how much free spending I have left? I have some big purchases coming up and want to know where I can look for any info.,false,test
+train-02669,Why was I charged a fee for debit or credit card payment?,false,test
+train-02679,You advertise no fee when paying with a card then my statement shows a fee.,false,calibrate
+train-02682,what is this extra charge with my purchase?,false,calibrate
+train-02695,How can I tell if there will be a fee added to my payment or not?,false,calibrate
+train-02698,I am worried that too much time has gone by for a transfer to be completed.,false,test
+train-02702,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that already.",false,calibrate
+train-02703,"I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.",false,calibrate
+train-02715,"A transaction I did to my friend hasn't arrived yet, why?",false,test
+train-02718,I made a transfer the day before yesterday within this country. It is still not showing up at all. I have double-checked and the account number is certainly right. I've actually type this multiple times. can you look into what is going on here?,false,calibrate
+train-02727,"how long does it take to transfer money, my retailer is waiting",false,calibrate
+train-02731,I sent money about 5 days ago and the recipient has not received the money yet.,false,test
+train-02755,I am just waiting for the transaction to be completed.,false,calibrate
+train-02756,How long do I have  to wait for my transaction to be completed?,false,calibrate
+train-02757,I did a money transaction and the recipient doesn't see it,false,calibrate
+train-02770,My transfer has not arrived.,false,calibrate
+train-02778,I'm getting concerned here.  I sent a friend some money and she isn't seeing it.  What's going on?,false,test
+train-02780,"I made a transfer for my rent payment about 2 days ago, but my landlord hasn't received it yet. It shows as done on my  side, and I've double check all account numbers and they are correct. Can you verify that the transaction was actually made?",false,test
+train-02792,Why can't the recepient of my money transaction see it?,false,calibrate
+train-02802,I transferred some money but it hasn't arrived.,false,calibrate
+train-02807,Why didn't my transfer get to the recipient?,false,test
+train-02812,"Hi, I sent my landlord my rent money a few days ago and while everything seems good on my end he says that he never got the money. I double checked the account number and it's correct. Can you help me figure this out?",false,calibrate
+train-02822,Recipient has not received the money,false,calibrate
+train-02823,The recipient can not locate funds.,false,test
+train-02828,Why is the transaction to my friend still pending?,false,calibrate
+train-02833,Why doesn't the person I sent money to see that transfer yet?,false,calibrate
+train-02834,"How long does it take for transfers to be approved?  I sent funds to my girlfriend, and she says that she has not seen any approved funds in her account.",false,test
+train-02835,How long will it be  before the person I sent money to is able to see it?,false,calibrate
+train-02845,"I need to verify a payment to my new landlord. I transferred the first rent payment a few days ago. While it shows on my side, the landlord is saying he hasn't received it yet. Can you verify that it has processed?",false,test
+train-02849,I just did a money transaction but its not showing they received it,false,test
+train-02854,when will my transfer arrive,false,calibrate
+train-02864,I sent a transfer to a friend that needs it urgently. It has already been 2 hours and still hasn't come through to her. How long does it normally take?,false,calibrate
+train-02868,How long do transfers take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,false,test
+train-02876,With what currencies can I add money?,false,test
+train-02877,What are the acceptable currencies for adding funds?,false,calibrate
+train-02880,How can I top up my card with another card?,false,test
+train-02899,I only have one other credit card from the US. Do you accept that?,false,test
+train-02909,Is American Express supported for adding funds?,false,test
+train-02910,Do you accept credit cards from the US,false,calibrate
+train-02919,Can I use any card and currency?,false,test
+train-02924,What currencies do you accept for adding money?,false,calibrate
+train-02925,Can I top off with a debit card?,false,test
+train-02930,Do you accept all cards and currencies?,false,test
+train-02934,What currencies are accepted to add money?,false,calibrate
+train-02940,Am I able to use my American Express to add money to my account balance?,false,test
+train-02956,I just have one additional card from the USA. Do you support that?,false,test
+train-02963,What other credit cards can I use?,false,test
+train-02968,Which currencies do you work with?,false,calibrate
+train-02969,Can I use this app for any currency?,false,calibrate
+train-02972,Is American Express supported for adding money into my account?,false,calibrate
+train-02973,Can you tell me which cards and currencies are supported?,false,test
+train-02975,"I only have one more US credit card, is it accepted?",false,calibrate
+train-02981,How can I use my American Express to add money into my account?,false,calibrate
+train-02982,What card or currency can I use to pay?,false,test
+train-02988,What currencies can be used for top up?,false,calibrate
+train-02989,"Do I have to top up in euros if I use a card, or can I use a different currency?",false,test
+train-02998,"I would like to order a virtual card, where can I get one?",false,calibrate
+train-03000,How can I sign up for a virtual card?,false,test
+train-03007,Where is my virtual card?,false,calibrate
+train-03017,my virtual card has not came yet!,false,test
+train-03023,Can you help me find the virtual card?,false,calibrate
+train-03026,How can I go about ordering a virtual card?,false,test
+train-03027,Where can i find the virtual card?,false,calibrate
+train-03029,What do I have to do to get my virtual card?,false,test
+train-03030,can i use my app to get a virtual card,false,test
+train-03034,How can I receive a virtual card?,false,calibrate
+train-03037,how to get virtual card,false,test
+train-03038,What is the best way to get my virtual card?,false,calibrate
+train-03050,I would like to order a virtual card.,false,calibrate
+train-03055,Can you assist me in acquiring a virtual card?,false,test
+train-03056,I want one of the virtual cards!,false,test
+train-03057,How come I didn't get a virtual card yet?,false,test
+train-03073,"I haven't received my virtual card yet, do yo know why?",false,test
+train-03075,What is the virtual card and how can i get one?,false,test
+train-03083,I haven't received my virtual card.,false,calibrate
+train-03085,I heard you have virtual cards. How do I get one?,false,test
+train-03091,Is there a way to order a virtual card on the website?,false,calibrate
+train-03092,Is there an alternative to a physical card?,false,test
+train-03098,How do I know where I can use my card?,false,calibrate
+train-03112,Who accepts the card?,false,calibrate
+train-03113,You accepts my card?,false,test
+train-03119,Where can I pay with my card?,false,test
+train-03129,Are there any limits to were my card is accepted?,false,calibrate
+train-03141,In what places can I use my card?,false,calibrate
+train-03150,Do all businesses take this card?,false,calibrate
+train-03155,"My top up did not show up as shown and my money has disappeared, can you help me fix this glitch problem?",false,calibrate
+train-03157,"I topped up recently and saw the money go through, but now it's just gone? What's going on",false,test
+train-03164,I believe my top up was reverted.,false,test
+train-03171,Seems like my top-up has been cancelled,false,calibrate
+train-03186,I think you reverted my top up.,false,test
+train-03188,"For some reason, the money I added was returned.",false,calibrate
+train-03196,Please explain why the funds I added were returned to my account.,false,calibrate
+train-03199,I did a topup successfully but its not showing in balance. I think there is some problem in system.,false,calibrate
+train-03200,I put some money in my account the other day but now its gone? Why is this?,false,test
+train-03205,"When I top-up, the app reverts it.",false,calibrate
+train-03207,What's the problem? I thought you offered crypto top up. This doesn't appear to be working at all. My money has now vanished from my account.,false,calibrate
+train-03209,Why is my top-up showing as cancelled?,false,test
+train-03212,I was checking my statement and my top-up has been reverted,false,test
+train-03213,"My money is gone. I had topped up recently and saw it was there, but now it's disappeared, what's going on?",false,test
+train-03217,I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?,false,test
+train-03225,Why is my top-up showing as reverted?,false,test
+train-03244,When I topped up the app reverted it.,false,calibrate
+train-03250,The app reverted after I topped-up,false,test
+train-03261,Can you explain to me why a top up would be reverted?,false,test
+train-03262,I topped up but my money is not showing. Why is that?,false,calibrate
+train-03264,It looks like my top-up was cancelled,false,test
+train-03268,Do you support top ups?,false,calibrate
+train-03274,The app reversed a top off I had.  What should I do?,false,test
+train-03275,What happened to the money that I deposited?,false,calibrate
+train-03278,i noticed that the funds were returned to my bank account. What happened?,false,calibrate
+train-03282,I am unable to use my top-up on the app. Could you explain this to me?,false,calibrate
+train-03283,"So, I was under the impression that you have an offer for crypto top up. This doesn't seem to be working. Now, the money has just disappeared from my account. What is the deal?",false,calibrate
+train-03286,It appears my top-ups have been canceled.,false,calibrate
+train-03306,Why hasn't my cash been deposited yet?,false,test
+train-03310,"The cheque I sent a few days ago has not been deposited yet, what is the hold up?",false,test
+train-03312,"my balance has not changed, despite depositing a cheque",false,calibrate
+train-03319,"I put some money in my account the other day and it's not gone in yet, can you help with this?",false,test
+train-03327,I did a cash deposit to my account but my balance is still the same. What happened?,false,calibrate
+train-03336,Where is my missing cheque I deposited?,false,test
+train-03345,I have made a recent check and cash deposit that isn't reflected in my balance.,false,test
+train-03347,The cheque I sent to you to have deposited a couple days ago has not cleared in my account yet. What is the issue?,false,calibrate
+train-03358,When will the check I deposited post to my account?,false,calibrate
+train-03363,"I deposited cash this morning, but it's not showing up in my account. Can you tell me where's my money?",false,test
+train-03364,How long does it take for a cheque to post to your account?,false,test
+train-03371,I updated by balance with a cheque yesterday but it isn't showing on my account. Did something go wrong?,false,calibrate
+train-03373,Why isn't my deposit showing up?,false,calibrate
+train-03385,"I made a cash deposit, but it hasn't shown up in my balance yet.",false,test
+train-03388,I haven't seen the cash yet from the cheque I deposited.,false,calibrate
+train-03393,Do you guys accept cash? Because i deposited some this morning and I can't see it in my account.,false,test
+train-03401,I still do not see the cash deposit in my account from last week. Why?,false,calibrate
+train-03403,"I deposited a check, but haven't received the funds for it.",false,calibrate
+train-03427,"My friend deposited $100 into my account, but it is not showing up!",false,calibrate
+train-03437,I deposited money but my balance hasn't been updated yet.,false,calibrate
+train-03439,I have cash deposit to my account but it is experiencing a problem,false,test
+train-03442,Why is the check I deposited this morning not showing up?,false,calibrate
+train-03444,When will my deposit be processed?,false,calibrate
+train-03452,I sent a check into the system but still haven't received the cash yet,false,test
+train-03456,I attempted to deposit a cheque yesterday but the balance isn't showing today. Is it still pending?,false,calibrate
+train-03461,where is my money from this morning,false,calibrate
+train-03466,What is going on with my cash deposit. I'm looking at my account balance and it is not there. It has been almost a week. Someone better get back to me asap.,false,test
+train-03470,"I deposited a cheque, but my account balance stayed the same.",false,calibrate
+train-03473,I made a check deposit but the cash hasn't arrived in my account yet.,false,calibrate
+train-03480,I deposited a cheque and its been days and I still haven't received the cash!!,false,test
+train-03488,"I need to figure out what these charges are on my account. They've been coming out for a couple of days. Can i get all of this money back? Also, I need to freeze my card.",true,calibrate
+train-03503,I don't recognize what this payment on my statement would be for.,true,calibrate
+train-03504,There has been a payment  in the App that has not be done by me.,true,test
+train-03506,I'm checking the app and I see a payment that's not mine.,true,test
+train-03508,A payment on my statement is wrong.,true,test
+train-03509,There's a payment that isn't mine on my app,true,test
+train-03510,What is this strange payment in my account?,true,test
+train-03511,I'm not sure where this charge came from.,true,calibrate
+train-03527,I am seeing in the App a payment that its not mine,true,calibrate
+train-03532,Is it possible someone has access to my card? I noticed that there are a couple of payments in the app I'm sure I did not make. Can you find out what's going on here?,true,test
+train-03533,There are some card payments that I haven't done myself. What is going on with my card and does somebody else have access to my card?,true,test
+train-03549,I did not charge my account for that transaction.  That's an error.,true,calibrate
+train-03554,This card payment isn't is recognition.,true,calibrate
+train-03555,why do I have an unknown payment?,true,test
+train-03557,"I just saw some charges on my card from the past days that I dont recognize, I need to freeze the card asap! Will I be able to get my money back?",true,test
+train-03560,I have a payment that I didn't make.,true,test
+train-03568,I saw a payment come out of my account for a merchant I don't remember.,true,test
+train-03595,There is a payment with my card which i definitely did not do.,true,calibrate
+train-03596,My app is displaying a payment I didn't make,true,test
+train-03600,There is a payment with my card which i definitely did not make by me .Never seen that it before.,true,calibrate
+train-03606,A random charge got added to my card,true,calibrate
+train-03634,I need help with some transactions in my account that I dont recognize or remember purchasing. Im not sure if the name is just different or what. Should my card be put on hold while the issue gets figured out to be safe or is it ok?,true,calibrate
+train-03635,I have a confusing payment appear on my statement and I don't recognise it!,true,test
+train-03638,"What is this card payment, I do not recognize it.",true,calibrate
+train-03643,on my statement there is a payment that I don't recognise,true,test
+train-03653,I would like to change my name after marriage.,false,calibrate
+train-03670,Why can't I edit my personal details?,false,calibrate
+train-03693,Need to report a change of address.,false,test
+train-03700,How do I change my details?,false,test
+train-03701,"my identity hasn't been verified and i can't edit my details, what's next",false,calibrate
+train-03709,"Change of location, need to change details",false,calibrate
+train-03714,Can I change my name?  I am not married.,false,calibrate
+train-03718,Is there a way to modify my details?,false,calibrate
+train-03720,I got a new address and need to change my old one.,false,test
+train-03728,I moved and would like to change my address.,false,calibrate
+train-03735,is there a way to change name?,false,calibrate
+train-03739,How do I input a new address?,false,test
+train-03740,Can someone assist me with updating my account details with changing my last name?,false,test
+train-03743,"Not living in same place, need to change details",false,test
+train-03760,I need to change my data.,false,calibrate
+train-03761,What should I do after I've moved and need to update my personal details?,false,calibrate
+train-03763,Where can I edit personal details?,false,test
+train-03767,Where can I modify my information?,false,calibrate
+train-03768,How do I change my last name?,false,test
+train-03770,How can I update my details since I moved?,false,test
+train-03780,Why do you need verification for my identity?,false,calibrate
+train-03784,Why are you asking so many questions about who I am,false,test
+train-03792,What is the reason for the identity check,false,test
+train-03803,Why do you guys need to verify my identity?,false,test
+train-03804,Why do I need to verify my identity?,false,calibrate
+train-03805,If my identy verifacation hasn't gone through can I use my account?,false,calibrate
+train-03807,Why do you need so much information about me,false,calibrate
+train-03808,"Can I use my account now, even though my identity verification has not gone through yet?",false,test
+train-03813,What is the first step I need to make for being able to access my account?,false,calibrate
+train-03824,Is my account accessible even though my verification of my identity has not passed yet?,false,test
+train-03831,What do you need my identity details for?,false,test
+train-03832,Why do I need to have my identity verified?,false,test
+train-03834,What is with the need to have all my ID information?,false,calibrate
+train-03844,Am I able to use my account if the identity verification is not complete?,false,calibrate
+train-03855,Why is checking my identity important?,false,test
+train-03864,How to verify my identity,false,calibrate
+train-03868,Is there anyway to bypass identity verification?,false,calibrate
+train-03869,Why do you need so much information about my identity?,false,calibrate
+train-03871,My identity hasn't been verified.  Can I use my account?,false,calibrate
+train-03890,Can i make transactions before identity verification?,false,test
+train-03892,Can you help me with proving my identity?,false,calibrate
+train-03901,Why isn't my id verified?,false,calibrate
+train-03911,I can't upload my identification.,false,calibrate
+train-03913,How long does it take to prove my identity?,false,calibrate
+train-03915,I am not able to prove my identity,false,test
+train-03929,My identity is unable to be verified.,false,test
+train-03931,The app does not recognize who I am.,false,calibrate
+train-03934,"Hearing about your verification results from us may take anywhere from 10 minutes to approximately one hour.  If this verification has in fact, failed, double-check to make sure that your images are clear.  Also make sure that your document photos have no blur or glare. They need to be readable.  You must also be 18 years of age or older and be a resident of Switzerland or the European Economic Area to open an account.",false,calibrate
+train-03942,What am i missing to verify my id?,false,calibrate
+train-03953,The app doesn't believe its me.,false,calibrate
+train-03960,My app says that I'm not verified.,false,test
+train-03967,Why is my identity verification process not working?,false,test
+train-03982,I need help proving that this is really me and to verify my identity.,false,test
+train-03991,Help my prove my identity.,false,test
+train-04011,"I don't know my PIN, how can I find that out?",false,calibrate
+train-04016,Where can I locate my card PIN?,false,calibrate
+train-04017,Tell me about the card PIN?,false,calibrate
+train-04028,Do I have a card PIN?,false,calibrate
+train-04033,How do I find my PIN number?,false,test
+train-04034,I am yet to receive my pin.,false,test
+train-04043,I didn't get a PIN yet. What gives?,false,calibrate
+train-04060,How do I know what my PIN is?,false,test
+train-04069,Does the PIN come under separate cover?,false,calibrate
+train-04076,"So, the card PIN?",false,calibrate
+train-04091,How do I get started when I get my card?,false,calibrate
+train-04092,Show me where I can see the PIN?,false,test
+train-04095,how to get card pin?,false,calibrate
+train-04097,Can you deliver the PIN separately?,false,test
+train-04098,is my pin the same as my passcode,false,test
+train-04099,how do i get a pin for my card,false,test
+train-04105,may I have a Visa and a Mastercard from you.,false,test
+train-04108,I want a mastercard,false,test
+train-04112,If I can't choose my card type will I be able to use it everywhere?,false,test
+train-04118,I want to apply for a Visa card.,false,calibrate
+train-04120,I would like a Visa card.,false,test
+train-04124,Do I have a Visa card as an option?,false,calibrate
+train-04129,is it ok if i use both visa and mastercard,false,test
+train-04130,Do I have a choice for a Mastercard?,false,calibrate
+train-04152,Does it matter if I use Visa or Mastercard?,false,calibrate
+train-04158,What do I have to do to get a Visa card?,false,test
+train-04161,I'd like to apply for a Visa Card.,false,test
+train-04164,Are you Visa or Mastercard?,false,calibrate
+train-04186,"Which card would I get, Visa or Mastercard?",false,calibrate
+train-04188,I want to get a Visa card,false,calibrate
+train-04200,I need to get visa and mastercard,false,test
+train-04202,I need mastercard as well as visa,false,test
+train-04203,Will I get a Visa card or Mastercard?,false,test
+train-04216,Can I have a mastercard?,false,calibrate
+train-04223,Can you make sure I get a MasterCard and not a Visa?,false,test
+train-04232,"Please tell me, do you use Visa or Mastercard?",false,calibrate
+train-04233,Can I choose what card I can use,false,calibrate
+train-04248,My wallet doesn't show my recent top up.,false,test
+train-04252,What do I do to Top up my card?,false,calibrate
+train-04255,I want to know how to transfer money with my credit card,false,test
+train-04258,My top up isn't in my wallet.,false,calibrate
+train-04264,Can i top up by card?,false,calibrate
+train-04285,How do I use a card to top up?,false,test
+train-04286,Can my account be topped-up by friends of mine.,false,test
+train-04289,My top up is not showing up in my wallet!,false,test
+train-04295,"I tried to top off using the card, but the money just disappeared?",false,test
+train-04302,"Can I add other people to my account, so they can top up?",false,test
+train-04314,I don't see my top up in my wallet.,false,test
+train-04317,How do I go about transferring money using my credit card?,false,test
+train-04319,my top up isnt there yet where do i find it,false,test
+train-04321,My wallet is empty even though I topped it up an hour ago.,false,test
+train-04326,How does someone else top up my account,false,test
+train-04329,Do i have to top-up with my credit card before I can transfer?,false,test
+train-04333,How can I use my credit card to transfer money?,false,calibrate
+train-04337,Can other people top up my account?,false,calibrate
+train-04339,How many times can I use a virtual card?,false,test
+train-04354,What are the disposable cards restrictions?,false,test
+train-04358,What sort of restrictions are there for the disposable cards?,false,calibrate
+train-04359,What is the limit on disposable cards?,false,test
+train-04362,Are there a certain amount of transactions i can do with one disposable card?,false,calibrate
+train-04368,What is the number of transactions I get with a disposable card?,false,calibrate
+train-04369,How many disposable virtual cards can you have?,false,calibrate
+train-04379,Are there restrictions on disposable virtual cards?,false,calibrate
+train-04382,Am I limited on the amount of disposable cards I can possess?,false,test
+train-04388,Is it possible to have more than one disposable card?,false,test
+train-04407,How many active transactions can I make with a disposable card?,false,calibrate
+train-04408,Please specify any limitations that come along with disposable cards.,false,calibrate
+train-04413,What is the maximum number of transactions that I can put on a disposable card?,false,test
+train-04414,I am required to make several disposable cards every day.,false,test
+train-04424,What are the rules for using disposable virtual cards?,false,test
+train-04425,What are the disposable virtual card limits?,false,calibrate
+train-04426,How many disposable cards can I have at one time?,false,calibrate
+train-04429,I need several disposable cards made per day.,false,calibrate
+train-04430,What is the maximum transactions for one disposable card?,false,calibrate
+train-04443,I must make several disposable cards per day.,false,calibrate
+train-04444,Can you please inform me of the restrictions for the disposable cards.,false,calibrate
+train-04454,How much transactions do I get with a disposable card?,false,calibrate
+train-04457,How many disposable  cards are available per account?,false,calibrate
+train-04459,I think someone is using my card without my permission!,true,test
+train-04463,I just got an email in confirming my purchase with my card. I login to the mobile app on the card and found out there are several purchase were made without me aware of it. Evidently someone had stole my card information and made these fraudulent purchase. I need the transaction to be reverse and have my card suspended.,true,test
+train-04465,card is being used by someone else,true,calibrate
+train-04471,There are charges on my card that I haven't purchased.,true,calibrate
+train-04489,I think my card has been used by somebody else since I was never in the little town where some transactions on this bill have come from. Please stop this right away.,true,calibrate
+train-04500,Someone might have had access to my card.,true,calibrate
+train-04512,"my card details could be stolen, as i didnt make these transactions",true,test
+train-04515,"Can you check about unauthorized use of my card, I think someone is using mine without my knowledge?",true,test
+train-04516,I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?,true,calibrate
+train-04534,Somebody used my card without my knowledge!,true,calibrate
+train-04536,What should I do if I think that someone might be using me card?,true,calibrate
+train-04554,Which ATMs accept this bill of fare ?,false,test
+train-04559,What ATMs accept my card?,false,test
+train-04561,Can you tell me where I can withdraw money?,false,test
+train-04562,What kind of ATMs would this card be accepted at?,false,test
+train-04568,What ATM machines allow this card?,false,calibrate
+train-04573,Will any ATM's decline my card?,false,test
+train-04596,Can I use a different bank ATM than my own?,false,test
+train-04602,Am I limited to what ATM I can use my card?,false,test
+train-04604,Tell me what ATMs take this card.,false,calibrate
+train-04606,Where is an ATM?,false,calibrate
+train-04609,Are there any ATM's near me that accept this card?,false,calibrate
+train-04614,What ATMs can I use this card at?,false,test
+train-04619,Which ATMs take the card?,false,calibrate
+train-04625,Where can I find an ATM?,false,calibrate
+train-04627,How do I know it is a Mastercard ATM?,false,calibrate
+train-04632,"Hi, i found a large amount payment in my old statements which i am sure was not made by me. I am aware that the time has passed but is there a way to raise a dispute for this payment now?",true,calibrate
+train-04641,A direct debit payment that I didn't authorise shows up in my app.,true,calibrate
+train-04643,i would like to dispute a direct debit payment,true,calibrate
+train-04644,Is it possible to dispute a debit payment from a couple of months ago.,true,calibrate
+train-04645,A direct debit payment I didn't do shows in my app,true,calibrate
+train-04650,Please tell me what this direct debit in my statement is,true,test
+train-04651,what is this charge on my card?,true,calibrate
+train-04659,"hey, I think someone stole my card numbers. There is a purchase showing up on my app from a store pretty far away from me.. I really need that money back to pay my rent.",true,test
+train-04670,Could I raise a dispute for a large payment that i found out was not done by me in my couple of last statements? I am aware its delayed now. Please help me out.,true,test
+train-04672,Who do I contact if there is a direct debit that I did not create.,true,test
+train-04676,There is a direct debit transaction on my statement that I think is not mine. How do I remove?,true,calibrate
+train-04680,"There's a weird payment showing in my app that I definitely haven't made myself, as I haven't used the card at all that day. Please cancel that and return my money.",true,test
+train-04681,There is a direct debit fee in the App that I didn't do.,true,test
+train-04703,What do I do if there is a direct debit on my account that shouldn't be there?,true,test
+train-04716,"I was checking the app for my account and I noticed there is an authorized charge on it.  I haven't used my card today, so I know I didn't do it.  I would like the transaction reversed and the money replaced.",true,test
+train-04726,"I notice a transaction a couple of weeks ago in my account, from a seller that I don't recognize. Is there a way we can trace back the information to make sure it was truly something I did?",true,test
+train-04749,I have a direct debit I didn't set up,true,test
+train-04754,I think I was charged by mistake on my debit statement.,true,test
+train-04759,I didn't make the direct debit payment on my account.,true,calibrate
+train-04771,I have a direct debit I didn't make,true,test
+train-04778,There was a direct debit I don't recognize.,true,test
+train-04794,What should I do about a direct debit that I did not set up?,true,calibrate
+train-04816,I am unable to access my app due to forgetting my passcode.,false,test
+train-04818,What should I do if I don't know my password?,false,calibrate
+train-04821,I forgot my passcode. Now what?,false,test
+train-04824,I am unaware of what my password is.,false,calibrate
+train-04827,Help me.  The passcode doesn't work.,false,calibrate
+train-04829,Is there a way to recover my password?,false,calibrate
+train-04831,What is my password?,false,calibrate
+train-04832,I forgot my password to get into the app!,false,test
+train-04837,I do not understand why my pass-code is not working.,false,test
+train-04842,I don't remember my login code,false,calibrate
+train-04858,I am entering my passcode but getting an error.,false,calibrate
+train-04868,Can you help me reset my passcode? I forgot it.,false,test
+train-04872,Where do I go to reset my passcode?,false,test
+train-04883,Can you tell me my code to get into the app?,false,calibrate
+train-04887,Can my password be reset if I do not have it?,false,test
+train-04913,I forgot the code I need to get into the app.,false,test
+train-04920,Why was I declined when I tried to get my money?,false,test
+train-04921,I could not access my money at the ATM,false,calibrate
+train-04928,Why was my request for cash declined?,false,test
+train-04934,Why can't I get cash out?,false,test
+train-04939,Is there a reason my cash withdrawal was declined?,false,test
+train-04940,My card won't let me withdraw money.,false,test
+train-04942,Could you tell me why my cash withdrawal was declined?,false,calibrate
+train-04944,My ATM transaction was cancelled.,false,test
+train-04948,The ATM keeps declining my card! I tried two different ATMs already can you please check if everything is alright with my account??,false,test
+train-04953,Why is my ATM cash withdrawal not working?,false,calibrate
+train-04967,A withdraw I tried to make at the ATM was declined I don't know why.,false,calibrate
+train-04972,"I tried to get money out of the Notting Hill ATM earlier, but wasn't able to. Is my card working okay? It's the first time I tried using it.",false,test
+train-04987,My withdrawal from the ATM was cancelled.,false,test
+train-04990,My cash withdrawal was declined.  Why?,false,calibrate
+train-04992,I attempted to get cash in the ATM but it was not authorized,false,calibrate
+train-04993,Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.,false,calibrate
+train-04998,Why can't I withdraw funds from my account?,false,calibrate
+train-05005,I tried to pull cash from an ATM but it wouldn't let me.,false,calibrate
+train-05006,"I tried to get money out of the Notting Hill ATM earlier, but I wasn't able to get it to work. Is my card with issue? It's the first time I tried using it.",false,test
+train-05016,Why would the ATM machine fail to give me the cash withdrawal I requested?,false,calibrate
+train-05021,"Hi, I am unable to use my card in ATM. I had tried my card in two ATMs but both ATMs declined it. Could you please check my account?",false,calibrate
+train-05022,The ATM won't let me take out cash,false,test
+train-05025,"My cash withdrawal was declined, why?",false,calibrate
+train-05027,Why can I not get cash from the ATM?,false,calibrate
+train-05041,I couldn't get money from the ATM,false,test
+train-05048,Is there a problem with my account? When I tried to withdraw cash at an ATM I was denied.,false,test
+train-05050,Why is my card being declined at the ATM? I have tried multiple ATMs and i keep running into the same problem. Could you verify that everything is okay with my account?,false,calibrate
+train-05052,I tired to get cash in the ATM but it was cancelled,false,test
+train-05064,Why am I unable to withdrawal cash?,false,calibrate
+train-05066,I entered the correct pin but I still couldnt get funds.,false,test
+train-05071,Why am I having trouble withdrawing cash?,false,calibrate
+train-05089,Why am I unable to withdraw money even though in the past I've done it just fine?,false,test
+train-05092,What does it mean when a payment is pending?,false,calibrate
+train-05096,There is a payment that I made that hasn't gone through yet.,false,test
+train-05103,Why is the payment showing as pending from things I bought this morning?,false,calibrate
+train-05109,"My card payment is just showing up as pending since forever, what's going on with that, it should be going through at some point?",false,calibrate
+train-05115,"It says ""pending payment?"" Why is it saying this?",false,calibrate
+train-05120,How come my card payment is still pending?,false,calibrate
+train-05122,How is my card payment still pending?,false,calibrate
+train-05125,Why is my payment still pending?,false,test
+train-05126,What does it mean when it says that I have a payment that is pending?,false,calibrate
+train-05127,My card payment is showing pending however this transaction was a couple of days ago. Is there a reason why it it still pending?,false,calibrate
+train-05147,Why is my card payment pending?,false,test
+train-05154,I'm still waiting on a payment,false,calibrate
+train-05155,I need to find out why my pending payment hasn't gone through.,false,calibrate
+train-05161,My card payment has been stuck on pending. What is the problem? It should have gone through by now.,false,calibrate
+train-05179,My card payment has been pending for a long time now. Why is it taking so long to take. It should have already made it through.,false,calibrate
+train-05183,My card payment has been on pending forever. What is the problem? It should have gone through at some time by now.,false,test
+train-05188,"I made a purchase this morning, and it is showing as pending.",false,calibrate
+train-05206,What does it mean when it says I have a payment pending?,false,test
+train-05223,I made a payment that seems to be stuck. It's been a couple of days already. Can you tell me how long it will take?,false,test
+train-05224,I made a payment that is not yet complete.,false,calibrate
+train-05226,What is the meaning of a pending payment?,false,calibrate
+train-05227,My payment is in the app but hasn't gone through yet,false,test
+train-05234,My credit card payment has been in pending status for a super long time.  I don't get it.  Why is it like this?  When will it go through?,false,calibrate
+train-05236,Why is this payment pending?,false,test
+train-05250,How long will my payment be pending?,false,calibrate
+train-05260,"I forgot my phone at the hotel, so I can't access the app.",false,test
+train-05262,my phone was lost,false,test
+train-05265,I lost my phone! Will my card still work?,false,calibrate
+train-05272,I left my phone somewhere and can't use the app.,false,test
+train-05278,I have an emergency and lost my phone.  I need help accessing my account.,false,test
+train-05288,"phone is gone, what should i do",false,test
+train-05291,"phone is gone, dont want others to access account information",false,calibrate
+train-05292,Is there something that I can do since my phone was stolen yesterday?,false,calibrate
+train-05301,"My phone was stolen yesterday, can you help me with this?",false,calibrate
+train-05303,My phone is at the hotel.  How can I use the app?,false,calibrate
+train-05312,My phone was left behind.  Can I still use my card?,false,test
+train-05315,"Everything I have was stolen yesterday making it so I don't have access to the app, what should I do?",false,test
+train-05323,I don't know where my phone is.,false,calibrate
+train-05328,what to do about stolen phone,false,calibrate
+train-05340,I accidentally left my phone at the hotel so now I'm not able to use the app.,false,test
+train-05343,I can't find my phone; what can I do to prevent someone from accessing my account on it?,false,calibrate
+train-05351,How do I use my card if I lost my phone?,false,calibrate
+train-05355,I can't use the app.  My phone is lost at the hotel.,false,test
+train-05356,"If I lost my phone at the hotel, can I still use the app?",false,test
+train-05361,I just replaced my phone but how do I use my card information?,false,test
+train-05376,Can I request a refund,false,calibrate
+train-05383,Hello. How do i go about getting a refund of an item i bought ? I want to cancel the payment since i have not received the item yet.,false,test
+train-05387,Can I cancel an order if I haven't received the item yet? And how can I get my money back? Please help. Thanks.,false,test
+train-05397,Please help me get a refund?,false,test
+train-05399,I just bought an item and changed my mind.  I have not received it yet how can I get refunded.  Thank you.,false,test
+train-05413,I want this fee reversed from my account.,false,test
+train-05416,I ordered something online a while ago and I haven't gotten it. I would like a refund.,false,calibrate
+train-05417,"I received the wrong color and size, can I return it?",false,calibrate
+train-05419,What's your refund policy if I bought an item from you?,false,calibrate
+train-05428,I would like to cancel my previous purchase.,false,test
+train-05443,Can I receive a refund for an item I purchased?,false,calibrate
+train-05447,I made an online purchase and the order has not shown up. Give me my money back.,false,calibrate
+train-05450,How do I begin the process of a refund?,false,test
+train-05451,I bought something and want the money refunded can I get some help with that?,false,test
+train-05455,I need a refund. This is not what i wanted.,false,calibrate
+train-05460,I would like to cancel my purchase.,false,test
+train-05472,Do you give refunds?,false,calibrate
+train-05475,"I'd like to get a refund for something I bought, is that possible?",false,test
+train-05480,How do I get my refund back?,false,calibrate
+train-05483,How can I get a refund for a purchase?,false,test
+train-05490,"I've been waiting for something that i've ordered for months now and it still hasn't arrived. I genuinely don't know what this company is doing, but put plainly, i've had enough. Please issue a refund immediately, i would not like to waste anymore of my time on these people.",false,test
+train-05494,"Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.",false,calibrate
+train-05495,"I ordered something, and now I have buyer's remorse. Since what I ordered hasn't come yet, can you just cancel the payment since I already know I want a refund for it?",false,test
+train-05505,Can you refund my purchase?,false,test
+train-05513,I need this item refunded,false,calibrate
+train-05517,I want a refund for an item,false,test
+train-05521,Is it possible to get a refund for the item?,false,test
+train-05531,"Hello, i'd like to inform you of an issue i'm currently experiencing. The goods i have ordered from your website have still not arrived yet; it has been over 3 weeks. I would like to be issued a refund swiftly and be redirected to more competent people. Thank you for your assistance.",false,test
+train-05538,"Can you explain your refund policy, please?",false,calibrate
+train-05539,How do I receive a refund for my item?,false,calibrate
+train-05544,I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?,false,test
+train-05547,"Why do you keep declining my transfers? It's been working well so far, but when I just tried to buy something, the card got declined. I tried it a few times, but same thing happened every try.",false,calibrate
+train-05559,Why do you keep declining my transfers? it's always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening .,false,calibrate
+train-05566,"I was doing a transfer and received a ""decline"" message.",false,calibrate
+train-05576,"I have been doing some online shopping, but when checking out, it keeps getting declined. I tried a few times and it wouldn't work. What could be wrong?",false,test
+train-05577,"It seems you keep declining my transfers. Before, it's always worked very well.Just now when I tried to buy something the card was declined. I tried more than once and it was the same thing each time.",false,calibrate
+train-05584,My recent transfer didn't go through - why not?,false,calibrate
+train-05586,What went wrong with my transfer?,false,calibrate
+train-05587,"I'm having issues with my card. You guys keep declining it for some reason. I haven't had any issues up until this point. What is going on? I've tried a handful of times with the same, unfortunate, result!",false,test
+train-05588,How can I check for an unsupported merchant for my transfer request?,false,test
+train-05590,I couldn't make a transfer because it was declined,false,test
+train-05595,How do I contact customer support about my declined transfer?,false,test
+train-05596,"Transfer was declined, could not complete request.",false,calibrate
+train-05599,I have a transfer that was declined.,false,calibrate
+train-05610,I tried to transfer but it was declined,false,calibrate
+train-05617,I tried to do a transfer but I got a message that it was declined.,false,calibrate
+train-05624,"My transfer was declined, why is that?",false,calibrate
+train-05643,"I'm trying to move money from my account to elsewhere, but it's giving me an error message.",false,calibrate
+train-05655,I just noticed my transfer was declined and I don't know why. Can you help me?,false,test
+train-05657,I got a declining message during a transfer? please tell me why,false,test
+train-05682,Why haven't I received a refund yet?,false,calibrate
+train-05683,when will I get my refund?,false,calibrate
+train-05685,A refund is taking too long.,false,calibrate
+train-05689,How come my refund hasn't appeared on my statement?,false,test
+train-05695,Where is my recent refund in the my statement?,false,test
+train-05702,"My refund has not arrived, and I am unsure why. Who do I contact?",false,test
+train-05708,I can not find my refund.,false,calibrate
+train-05719,I cannot see a refund in my account,false,test
+train-05741,My statement has not shown my refund.,false,calibrate
+train-05750,Can you tell me why a refund I'm owed is not showing on my statement?,false,test
+train-05754,Why is my refund missing in my statement?,false,calibrate
+train-05761,who should i contact if my refund doesn't go through?,false,test
+train-05766,I am still waiting for a refund,false,test
+train-05767,"I requested a refund from a seller a while ago, but when I check my statements it doesn't show up. Can you help me get my refund.",false,test
+train-05772,"Would you please tell me the status of my refund request for a large purchase I made not long ago? I contacted the merchant nearly a week ago, but haven't received it.",false,calibrate
+train-05774,I requested a refund but can't see it.,false,calibrate
+train-05796,When will I be able to see the refund,false,test
+train-05804,I returned an item but don't see it on my account?,false,test
+train-05807,"I'm looking at my statement, and my refund is not on there.",false,calibrate
+train-05808,I'm due a refund and it is not on my statement.,false,calibrate
+train-05811,I was told I would be getting a refund but I have yet to see it,false,calibrate
+train-05818,I don't see a refund in my account.,false,calibrate
+train-05820,"I am waiting on this refund, hurry up.",false,calibrate
+train-05826,I'm expecting a refund but it's no where to be seen,false,calibrate
+train-05846,What are the reasons why a card payment would be declined?,false,calibrate
+train-05853,You have declined my  payment.,false,test
+train-05855,Can you tell me why my card is not working? I keep trying to use it but it keeps rejecting my payment. I am being careful and entering the info correctly but it still happens.,false,calibrate
+train-05859,Why was my card declined in a shop?,false,calibrate
+train-05862,I use this card all the time so why did it get declined at the store today?,false,test
+train-05871,I'm sure I have enough money so why didn't the store accept my card?,false,test
+train-05890,Why didn't my card payment work?,false,calibrate
+train-05892,How can a payment be declined,false,calibrate
+train-05900,"my card payment has been declined, do you know why?",false,calibrate
+train-05903,Why won't you accept my payment? I keep trying with this card and it's not working.,false,calibrate
+train-05905,For some reason my card payment didn't work,false,calibrate
+train-05930,Why do you keep declining my payment?I tried several times already with this card and it is just not working.,false,calibrate
+train-05931,The card payment is declined.  Please inform me why.,false,test
+train-05933,Why would you decline my card?,false,calibrate
+train-05938,"I've tried many times to make a payment, but it's not going through.  What's wrong?",false,test
+train-05939,Why has my card been declined?  whats the deal?,false,calibrate
+train-05952,Why was the payment on my card declined?,false,test
+train-05953,I made a card payment but it didn't work. Why not?,false,calibrate
+train-05968,I just got my new card and tried using it and it was declined?,false,test
+train-05978,"I have enough money in my account, so why is my card being declined?",false,calibrate
+train-05986,Please help to explain to me why my new card was declined when I tried to use it at my grocery store this morning to pay for the items I needed.  I tried three times to use it and it kept being declined.  I was very embarrassed standing there trying to buy my groceries.,false,test
+train-05989,"i put in money for vacation and its not showing. i need that money today, how long will it take",false,calibrate
+train-05992,When will my transfer finish pending?,false,test
+train-05995,How long does it take for a money transfer to show up?,false,test
+train-05996,Why is a transfer I have still pending?,false,calibrate
+train-06000,I sent a transfer and it has been pending for awhile. How long will it stay pending?,false,test
+train-06001,"I transferred money to another country several days ago, but my transaction is still pending. i have checked that the accounts are keyed in correctly. what sees to be the problem?",false,calibrate
+train-06010,Tell me why my transfer is pending.,false,test
+train-06013,How long is a transfer in the pending status?,false,calibrate
+train-06024,How long until transfers complete?,false,test
+train-06032,The transfer was accepted but now it's stuck on pending. When will it go through?,false,calibrate
+train-06033,I have not seen any changes in my account balance(s) after making a transfer.,false,test
+train-06037,How long is the wait for a money transfer to post?,false,test
+train-06041,It seems like a transfer is pending.,false,test
+train-06057,Could you please help me figure out why the seller has not received their money after I sent it.,false,test
+train-06069,I have a transfer that is pending.,false,test
+train-06072,How long would does it take for a seller to receive an EU transfer if I bought something from them and sent them the money immediately?,false,test
+train-06076,Why is there a pending time on my transfer?,false,calibrate
+train-06079,How long will my transfer be pending?,false,test
+train-06080,How long will a transfer be pending for?,false,test
+train-06082,I have a trasnger that is pending and wondered about it.,false,calibrate
+train-06084,"I'm waiting for a money transfer to show, still.",false,test
+train-06085,I am still waiting for a money transfer to appear.,false,calibrate
+train-06091,I am having to wait for my transfer to be fully processed. It seems to be taking a very long time in the pending phase. What is the normal turn around time that I can expect to see it completed?,false,calibrate
+train-06095,Why does my transfer still say it is pending?,false,test
+train-06103,Why is my last transfer pending?,false,calibrate
+train-06119,"It seems like I have been waiting forever for this international transfer. Why is it taking so long? C'mon, it's 2018, things happen at a click of a button. All of the account information is correct, so how long will this take?",false,test
+train-06121,Why is my transfer pending when I already made it?,false,calibrate
+train-06123,"What does it mean when a transfer is ""pending""?",false,test
+train-06127,Can you tell me why my transfer is pending still?,false,test
+train-06129,I have a transfer that was approved that I'm urgently waiting for. How long am I supposed to wait for it?,false,calibrate
+train-06146,Can you delete the account?,false,calibrate
+train-06148,"I need to delete my account, please.",false,calibrate
+train-06149,unhappy with service need to delete account,false,test
+train-06152,How do I close my account?,false,calibrate
+train-06153,I want to shut down my account as soon as possible.,false,test
+train-06159,What steps do I need to do to delete my account?,false,test
+train-06164,i'm not satisfied with the services and no longer want to be a customer,false,calibrate
+train-06169,I am upset with your service.  Please delete my account.,false,test
+train-06173,I want to stop my account,false,calibrate
+train-06175,How do I delete my account? I am dissatisfied with the service.,false,test
+train-06187,Delete my account now please.,false,calibrate
+train-06188,Help me terminate and close my account.,false,test
+train-06199,Help me delete my account.  I am not satisfied with the service.,false,test
+train-06204,"I don't want this account anymore, how do I delete it?",false,test
+train-06207,I no longer want to keep this account.,false,test
+train-06216,make my account go away,false,test
+train-06218,I would like to delete my account. I'm not happy with the service you're providing,false,test
+train-06220,Your service is bad.  Close my account.,false,calibrate
+train-06222,I am looking to delete my account. I'm not happy with the service provided by you.,false,calibrate
+train-06227,I want to deactivate my account.,false,test
+train-06239,"The company is no good, please terminate my account.",false,calibrate
+train-06246,What do I do now my credit card has been swallowed by the ATM?,false,test
+train-06250,My card got stuck in an ATM.,false,calibrate
+train-06253,My card is stuck in the ATM?,false,calibrate
+train-06258,How can I get my card out of the stupid ATM that ate it?,false,test
+train-06265,What should I do since my card is trapped in the ATM?,false,test
+train-06295,My card was eaten by the cash machine what do I do?,false,test
+train-06299,The ATM ate my card; how do I get a new one?,false,calibrate
+train-06313,"I only made one transaction at this place, but it's appearing multiple times.",false,calibrate
+train-06323,What happens when I am charged twice?,false,test
+train-06340,I have been charged twice this week for a couple of things on my card. Can you please check this out for me and return the double charged items back?,false,calibrate
+train-06344,"I had a duplicate card and bought something and it showed up twice. I canceled my card, how do I get my money back?",false,calibrate
+train-06360,I have been overcharged.,false,test
+train-06375,I was charged twice.,false,calibrate
+train-06384,Why was I charged twice for my item!,false,test
+train-06388,"I was charged twice, when I didn't purchase anything twice.",false,calibrate
+train-06390,I think I was double charged,false,calibrate
+train-06395,"Hi, I was looking over my card receipts for the past week and I realize I had a charge put through two times for the same single restaurant visit. Can one of the charges be removed so that I can get the money back that was mistakenly taken from my account?",false,calibrate
+train-06400,I see a duplicate payment.,false,calibrate
+train-06405,Why was I charged twice?,false,calibrate
+train-06406,I was charged multiple times for one purchase,false,calibrate
+train-06416,"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you remove one of them as it's wrong and clearly was declined?",false,test
+train-06420,Why did I get charged more than once?,false,calibrate
+train-06427,My statement shows different transaction times.,false,test
+train-06438,I need a transaction reversed from my account.,false,calibrate
+train-06444,Why does my statement show various transaction times?,false,test
+train-06449,"I went for a meal in Seattle and paid the bill but I think they charged me twice, the first time they swiped the card I got a notification to say the money had gone out the account but then I added a tip and I think they swiped it all again. Can you refund one of the charges?",false,test
+train-06451,I noticed a duplicate charge on my statement.,false,calibrate
+train-06457,"Looks like my card payment was made two time by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",false,test
+train-06458,"In reviewing my statement, I show I have two charges for the same purchase at the same time, which I have not made in duplicate? How do I get this solved?",false,test
+train-06466,I got charged twice,false,test
+train-06470,Who should I talk to or go to resolve a duplicate charge on my statement?,false,test
+train-06502,Can I see the source of my available money?,false,calibrate
+train-06508,Who is giving me my money?,false,calibrate
+train-06513,What kind of security protects my money?,false,calibrate
+train-06515,Can I track history on funds?,false,calibrate
+train-06524,Is there a way to see where my money originally came from?,false,test
+train-06528,I need to verify the source of funds.,false,calibrate
+train-06540,How do I know where my money comes from?,false,calibrate
+train-06542,Why do I need to verify my funds?,false,test
+train-06544,how do i track the moeney,false,test
+train-06546,How do I know where my funds come from?,false,test
+train-06550,Is there a way to see my money's source?,false,test
+train-06554,Can you tell me where my funds come from?,false,calibrate
+train-06557,How can I prove the source of my funds?,false,test
+train-06571,can i see money source?,false,test
+train-06578,Where is my top-up generated from?,false,calibrate
+train-06580,Can I see where my funds come from?,false,calibrate
+train-06581,Where can I check out the source of available funds in my account?,false,test
+train-06588,How can I check to see where my funds come from?,false,calibrate
+train-06593,How do I see the source of my money?,false,calibrate
+train-06594,How long am I to wait before the transfer gets to my account?,false,calibrate
+train-06601,I am yet to receive the money in my account how long will this take?,false,calibrate
+train-06603,How long will this transfer from europe take?,false,test
+train-06612,I have to quickly transfer something to China. How long will it take to arrive there?,false,test
+train-06614,"In the US, how long is the wait for a transfer?",false,calibrate
+train-06635,How long does a transfer from the US take?,false,test
+train-06640,Can you please tell me how long it takes for the transfer to be available.,false,test
+train-06650,I need to transfer something to China. It is urgent. How many days will it take to get there?,false,calibrate
+train-06651,I need quickly transfer something from China. About how long will it take?,false,calibrate
+train-06655,How do i transfer something faster than normal?,false,test
+train-06656,"I need to transfer something from China, How long will it take?",false,calibrate
+train-06657,It's been a couple days how much longer do I have to wait for my transfer?,false,calibrate
+train-06670,I need to urgently transfer something from China. How long will it approximately take?,false,test
+train-06671,"I need to transfer something ASAP from China, how long will it take to post to my account?",false,calibrate
+train-06674,"I transferred money from the US, How long does it take?",false,calibrate
+train-06675,"I need some money transferred ASAP, how long does the process take?",false,test
+train-06676,How long will a transfer take from Europe?,false,calibrate
+train-06678,What is the estimated wait time on a US transfer into my account?,false,test
+train-06705,Estimated time arrival for transfers?,false,test
+train-06706,What are the time frames for the money to be available in my account?,false,test
+train-06711,How long does it take for a transfer to reach my account?,false,calibrate
+train-06713,What is the length of time for money to reach the account?,false,test
+train-06715,Why hasn't my transfer from Europe gone through?,false,calibrate
+train-06727,Why has my card payment been reversed?,false,test
+train-06730,How come the money from the merchant appeared back into my account?,false,test
+train-06732,I think my card payment has been refunded,false,test
+train-06736,Why would my payment have been returned to my account?,false,test
+train-06737,I bought something and already paid for it but now I don't see it.,false,test
+train-06742,I made a payment with my card that was cancelled?,false,test
+train-06744,My payment didn't work and the money is in back in my account.,false,test
+train-06755,The card payment didn't work,false,calibrate
+train-06764,"My card payment was reverted, why?",false,test
+train-06770,My money is back in my account after a seller contacted me stating they never received payment. I am positive it was deducted out of my account. Please get this sorted out right away.,false,calibrate
+train-06772,Seems like my card payment has been cancelled,false,calibrate
+train-06773,Can you please tell me why my card payments are not going through when I try to buy something online? When I put in my card payment it takes it but it comes back a while later.,false,test
+train-06776,What happens when a payment is reverted?,false,test
+train-06781,"I bought something and received it, but the payment went back to my account. Is the seller okay?",false,calibrate
+train-06783,why would a merchant refuse a payment,false,test
+train-06790,"I need help to resolve mix up on my card payment. My account shows the money was taken out and then put back in the account. Then I received a message from the seller, It said that they did not get my payment.",false,test
+train-06800,My payment has been returned.,false,calibrate
+train-06801,What does it mean if my payment has been reverted?,false,test
+train-06805,I think a card payment I made was cancelled.,false,test
+train-06807,Why did you cancel my card payment?,false,calibrate
+train-06815,My card payment's cancelled,false,calibrate
+train-06816,What does it mean if my payment was reverted?,false,test
+train-06823,"There's a problem - I bought something about a week or two ago but just today the payment somehow came back into my account! I already received the item though, what's going on here?",false,calibrate
+train-06825,I think the payment from my card was revereted,false,calibrate
+train-06831,Why would the app revert my payment?,false,calibrate
+train-06837,My card payment has not been withdrawn from my account,false,test
+train-06840,Please tell me why the purchase I made online returned payment. I really wanted this item and I've been trying for 2 weeks.,false,test
+train-06848,I think a payment I made with a card was cancelled.,false,calibrate
+train-06855,Why would a merchant revert my payment?,false,calibrate
+train-06862,Why have I received a rebate for my payment after a week?,false,test
+train-06863,"Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?",false,calibrate
+train-06877,What do I do if my payment was reverted?,false,test
+train-06880,My payment did not go through because the app reverted it,false,test
+train-06889,Do I have to go to the bank to change my PIN?,false,test
+train-06900,I need to change my card PIN.,false,calibrate
+train-06913,Which ATM's am i able to change my PIN?,false,calibrate
+train-06915,Can my PIN changed remotely without visiting a bank?,false,calibrate
+train-06916,Which countries can I change my PIN in?,false,test
+train-06917,Can I change my pin through the app?,false,test
+train-06925,Can I change my PIN in Austria?,false,test
+train-06928,I must change my PIN as soon as possible.,false,test
+train-06931,Do I have to change my PIN at a bank?,false,calibrate
+train-06961,I would like to change the the PIN on my card.,false,calibrate
+train-06967,Please help me change my PIN.,false,calibrate
+train-06968,Set a new PIN please.,false,test
+train-06971,How can I change my Rowlock ?,false,test
+train-06973,Changing my PIN,false,test
+train-06978,Can my PIN be changed in any cash machine?,false,calibrate
+train-06984,"
+Which cash machines will allow me to change my PIN?",false,calibrate
+train-06989,Can I change my PIN if I want to?,false,calibrate
+train-06991,"Your card pin can be changed at any Visa or MasterCard ATM with Pin services, excluding countries such as Belgium, Luxembourg, Austria, Germany, Spain, and France.",false,calibrate
+train-06995,Which atms allow me to change my pin?,false,calibrate
+train-07001,At what ATM can I change my PIN?,false,test
+train-07026,Hello - I'm on the app and trying to purchase crypto. It's not going through. What am I doing wrong?,false,calibrate
+train-07030,Why didn't my transfer to a beneficiary go through?,false,calibrate
+train-07031,"For some reason, I'm unable to transfer funds.",false,calibrate
+train-07041,i tried to do a transfer to an account but it didn't work,false,test
+train-07042,I just got an error message saying my transfer is not possible? Why is that? I've transferred money before and it worked without problem,false,test
+train-07047,Why can't a beneficiary receive a money transfer from me?,false,calibrate
+train-07054,Why did my transfer to a beneficiary fail?,false,calibrate
+train-07055,Explain why I can't do a transfer to an account.,false,test
+train-07057,I'm suddenly getting an error while attempting a transfer that it isn't possible. Why? I've done it before.,false,test
+train-07062,Why are you not accepting my transfer!! I've tried a couple times already now and it just keeps showing an error message,false,calibrate
+train-07063,Will a beneficiary not accept a transfer?,false,calibrate
+train-07065,For what reason can I not transfer money to a beneficiary?,false,calibrate
+train-07080,Just received a message that my transfer is not possible??  What is going on.  I have done this before with no issues.,false,calibrate
+train-07083,I am trying to complete a transfer but I keep getting an error message.,false,test
+train-07087,Why was my transfer stopped ?,false,test
+train-07089,I have been trying to exchange this for crypto but the app won't work could you please help me?,false,test
+train-07093,I don't understand why you aren't accepting my transfer. After a couple times trying I'm still getting an error message.,false,calibrate
+train-07096,Why can't I use my beneficiary?,false,test
+train-07110,Why can't I add any beneficiary I choose?,false,test
+train-07111,Why am I unable to transfer money when I was able to before?,false,calibrate
+train-07116,The app won't let me transfer money to a beneficiary,false,test
+train-07119,"I was trying to make a transfer and got an error message telling me it was not possible to make the transfer. This has never happened before, what happened?",false,calibrate
+train-07138,"While transferring money, its getting error out as my transfer is not possible. Please help me in this as earlier i was able to do it successfully.",false,calibrate
+train-07150,My card isn't letting me purchase something and I wanted to know why.,false,calibrate
+train-07152,is a transfer to a beneficiary allowed?,false,test
+train-07180,"I made a transfer and the receiver said an amount was received, but less than the right amount. I now have to transfer more to get the remainder to the receiver. Can you tell me about this. What's been going on?",false,calibrate
+train-07191,Why am I seeing a transfer fee on my bank statement?,false,calibrate
+train-07195,"I was charged a fee for the transfer, but can you tell me why?",false,calibrate
+train-07196,"So I've been using my account frequently to manage payments for my vacation house in a different country, and now I'm getting hit with ridiculously high fees! What's with that? Ought not I be rewarded as a frequent user?",false,test
+train-07197,I bought something online and it says there was a fee to transfer money. Isn't that free?,false,test
+train-07200,Why are you charging me a transfer fee?,false,test
+train-07209,How much do I have to pay if I want to transfer money?,false,test
+train-07210,I thought transfers were free. Why was I charged to transfer?,false,calibrate
+train-07212,"I thought I can make transfers for free, this is not fair. I bought something online from abroad and there was some weird additional fee that I've never seen before?",false,calibrate
+train-07216,Why am I being charged for transfers? Are they not free?,false,calibrate
+train-07221,"I thought transfers were free, why was I charged?",false,test
+train-07223,Are money transfers free?,false,test
+train-07225,who charged my card,false,test
+train-07235,what is this fee for transfering,false,calibrate
+train-07236,This isn't fair! I thought transfers could be made for free. I just made  a purchase online from abroad and now see some strange fee that I've never seen before.,false,calibrate
+train-07244,There is a fee from a transfer that is not supposed to be here!,false,calibrate
+train-07259,I used this account a lot during the last month to manage my payments for my new place abroad. Seems that suddenly fees have increased? Shouldn't you instead reward your frequent customers instead of putting an additional fee suddenly?!,false,test
+train-07260,I thought that transfers are free. Why was I charged an extra fee?,false,calibrate
+train-07276,Is it free to transfer money or is there a fee?,false,calibrate
+train-07278,"I've use this account all the time, including over this past month, to pay for things from my new place abroad. I'm a really good customer, so why do I suddenly have new fees? I should be rewarded instead of charged more fees.",false,test
+train-07297,I noticed that there was an extra charge fee on my account. Could You explain to me why?,false,calibrate
+train-07299,Does it cost anything to buy something from another country? Like is there going to be hidden transfer fees or currency conversion fees?,false,test
+train-07300,Why do I have an unexpected fee on my bill?,false,calibrate
+train-07303,Why are there additional fees for transfers?,false,calibrate
+train-07318,I was charged a fee for a transfer. Where did it come from?,false,calibrate
+train-07319,Why did I get charged a fee for my transfer?,false,calibrate
+train-07321,Why was a fee charged to me for transferring money?,false,calibrate
+train-07326,This transfer incurred a fee that I don't think is right.,false,calibrate
+train-07343,Can i receive transfers from my employer to this account?,false,test
+train-07351,I would like to receive my salary in a different currency. How does that work?,false,calibrate
+train-07356,How can you transfer my salary to my correct currency?,false,test
+train-07359,I received my salary in the wrong currency. How do I change this?,false,calibrate
+train-07371,Can I receive money in a different countries money?,false,calibrate
+train-07383,Can I use my salary for this?,false,test
+train-07390,I use GBP for my salary deposits. Must I set this up somewhere?,false,calibrate
+train-07391,"I was wondering, Can I get my pay in another currency?",false,test
+train-07393,what currencies can I receive my salary in with this?,false,test
+train-07394,Who can send me money?,false,calibrate
+train-07395,"My salary is in GBP, is this something I need to configure?",false,test
+train-07398,How does one send me money?,false,test
+train-07407,Is there any way to get my salary in a different currency?,false,test
+train-07423,Can I use a different currency with my salary?,false,test
+train-07424,My salary is in GBP. Do I need to configure this somewhere?,false,test
+train-07429,Is there a reason that my transfer failed?,false,calibrate
+train-07430,Why didn't my transfer complete?,false,test
+train-07449,I have tried 5 times at this point to complete a transfer that's simply standard. What appears to be the problem? Is your system messed up?,false,calibrate
+train-07456,My transfer failed when I tried.,false,calibrate
+train-07467,Why won't my transfer go through?,false,test
+train-07473,Can you tell my why my funds transfer did not work properly?,false,test
+train-07474,Why didn't my transfer work?,false,calibrate
+train-07486,"Hello, I am buying a flat and need the inital payment for the mortgage to go through. It keeps showing up as error, what is going on? Can you please help me make this transfer?",false,calibrate
+train-07492,Why didn't this transfer work?,false,test
+train-07493,"Hi, I have been transferring money to my friends since morning, but all my transactions were getting failed. Can you please look into this issue.",false,calibrate
+train-07494,"My transfer did not work, what was the reason?",false,test
+train-07511,"This morning, I tried to send money to my friends several times but each time the transfer fails.  Why does it keep failing?  The transfer gets rejected but I do not know what is causing it to be rejected.",false,test
+train-07525,I couldn't make a transfer,false,test
+train-07533,Why wouldn't a transfer go through?,false,test
+train-07535,I did a transfer earlier but see that it failed to go through.,false,calibrate
+train-07538,The attempted transfer failed.,false,calibrate
+train-07540,Why does my transfer keep failing? I've tried 5 times and they all failed.,false,calibrate
+train-07541,A mortgage payment I'm making is giving me an error message.  This is the first time I'm making this payment and want to know what's wrong.,false,test
+train-07543,I need assistance completing a transfer. I'm trying to purchase a flat and need the money for the initial mortgage payment. I keep getting an error and the transfer is not going through. What is going on here?,false,calibrate
+train-07544,What are the reasons that my mortgage payment won't go through? I'm getting an error and don't know how to correct to get this transfer to go through.,false,calibrate
+train-07547,I'm trying to make a bank transfer but It's not going through. Could there not be enough funds to transfer or something? Have I done it too many times?,false,calibrate
+train-07548,I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?,false,calibrate
+train-07549,Can you please explain why my transfer failed?,false,calibrate
+train-07551,I am trying to transfer money and something is going wrong.,false,test
+train-07555,"I tried and tried, but I could not complete my transfer. Tell me what is wrong.",false,test
+train-07560,why do i have a failed transfer,false,test
+train-07568,I have an account that is empty of funds. Can I transfer some from another bank?,false,test
+train-07591,How can I move money from my account at a different bank to the account I have at this bank.,false,calibrate
+train-07598,How can I transfer money into my account?,false,test
+train-07604,What are my bank details so I can do a transfer?,false,calibrate
+train-07621,I need to know the process to transfer money into my account.,false,calibrate
+train-07628,How do I go about transferring money into my bank account?,false,calibrate
+train-07630,How do I initiated a bank transfer to top up?,false,test
+train-07632,Whats the process of tranfering money into an account?,false,calibrate
+train-07645,Can you tell me how transferring money into my account works?,false,calibrate
+train-07646,Help! My account doesn't show any funds. Is transferring funds an option I can use?,false,test
+train-07649,I was wondering about transferring money into my account and how it works.  Can you tell me about that?,false,calibrate
+train-07658,How does your app transfer the money,false,calibrate
+train-07668,How can I transfer money to this account from another bank?,false,calibrate
+train-07677,I need money put into this account from another one.,false,test
+train-07680,The top-up card is verified how?,false,calibrate
+train-07683,Explain to me how to verify the top-up card.,false,calibrate
+train-07684,How can I verify my top-up card?,false,calibrate
+train-07689,Where is the top-up verification code located?,false,test
+train-07695,Why do you ask for top-up verification?,false,calibrate
+train-07701,How do I verify my top up?,false,test
+train-07702,How do I find the top-up verification code?,false,test
+train-07703,Why does top-up need to be verified?,false,calibrate
+train-07706,How can I verify the top-up card?,false,test
+train-07711,Do I need to verify my top-up?,false,calibrate
+train-07715,How do i find my top-up card's verification code?,false,calibrate
+train-07718,What is the significance of verifying the top-up?,false,calibrate
+train-07724,I can't see a verification code anywhere,false,test
+train-07726,What do I do to verify a top-up?,false,calibrate
+train-07728,How to verify top up card?,false,calibrate
+train-07742,Where can i find my top-up verification code?,false,calibrate
+train-07767,Can I verify my top-up card?,false,test
+train-07770,this verifying the top up is annoying,false,test
+train-07772,How are top-ups verified?,false,test
+train-07773,Tell me how I can verify a card top-up.,false,test
+train-07777,Where do I find the verification code for the card I'm topping up?,false,calibrate
+train-07778,Where can I find the verification code for a top-up?,false,calibrate
+train-07783,"I just want to top-up, why do I need to verify anything?",false,test
+train-07784,Verifying top-up cards necessary?,false,calibrate
+train-07789,What can I do to verify my card?,false,calibrate
+train-07799,I need help finding the verification code on the top up card.,false,test
+train-07805,I'd like to order an additional card,false,test
+train-07812,What's the limit on total number of cards I can have?,false,test
+train-07815,How can I create another card linked to this account?,false,test
+train-07819,Can I have more physical cards?,false,calibrate
+train-07829,I have left my card at my parents house. Can you send me a spare one please to use in the meantime?,false,test
+train-07852,I'd like to have extra cards. Will I have to pay for that?,false,calibrate
+train-07854,How do i request more physical cards?,false,test
+train-07861,Where do I order additional cards?,false,calibrate
+train-07862,How much would an extra card cost?,false,test
+train-07866,Can another family member hold a card for this account in addition to mine?,false,test
+train-07897,How many active cards can I have?,false,calibrate
+train-07901,I'm looking to get an additional card.,false,calibrate
+train-07904,Is it free to send out more cards?,false,test
+train-07907,How much is it to send out additional cards?,false,calibrate
+train-07912,I would like a second card.,false,test
+train-07920,Are extra cards free?,false,test
+train-07932,Is it possible to give a second card from my account to my daughter?,false,calibrate
+train-07934,Do you have any options to top up with a cheque on my account?,false,calibrate
+train-07937,I can't find any option to top up with a cheque?,false,test
+train-07942,How can I put more money into my account?,false,test
+train-07952,Do you take checks?,false,calibrate
+train-07962,I want to do a cash deposit to top up. How do I do this?,false,test
+train-07967,Can I cash deposit to top up my account,false,calibrate
+train-07972,Can I top-up by cheque?,false,test
+train-07998,How do I use a check to top up?,false,calibrate
+train-08004,Is there an option to top up with a cheque?,false,calibrate
+train-08005,"Help, I need to top up my account. Where do I send a check?",false,calibrate
+train-08016,I want to use a cheque to pay.,false,test
+train-08018,Where would I find top up by cash deposit?,false,test
+train-08036,I tried to deposit a cheque into my account and it is not letting me.,false,calibrate
+train-08038,What's the best way to use a cheque to top up?,false,test
+train-08049,What do i do to get a physical card?,false,test
+train-08050,Can I request a card?,false,test
+train-08052,"I need an actual card that I can hold in my hand, how do I do that?",false,calibrate
+train-08057,Is it possible to get a physical card?,false,test
+train-08073,Do physical cards cost money?,false,test
+train-08079,Where do you deliver cards to?,false,calibrate
+train-08085,Is there a fee to get an actual card?,false,test
+train-08089,How can receive a physical card,false,calibrate
+train-08099,I really want a physical card. How do I get one?,false,test
+train-08109,Can I receive my card anywhere?,false,calibrate
+train-08113,How much for an actual card?,false,calibrate
+train-08116,Card delivery services? Where?,false,calibrate
+train-08119,How can I order my card?,false,test
+train-08136,Is there a fee to order a physical card?,false,calibrate
+train-08150,What are the places that you deliver cards to?,false,test
+train-08153,How much is a physical card?,false,test
+train-08174,Why was my virtual card rejected?,false,calibrate
+train-08177,The virtual card won't work.,false,test
+train-08203,What do I have to do to get the virtual card to work?,false,calibrate
+train-08214,"Over the holiday I withdrew cash from the ATM and it seems that I was severely overcharged. Had I known that I would be charged those fees, I would not have used the ATM!",false,test
+train-08221,I think the exchange rate for my for my cash withdrawal is wrong,false,test
+train-08223,"While abroad, I got cash, and the exchange rate applied is wrong.",false,calibrate
+train-08234,I believe I got a wrong exchange rate when I got cash.,false,test
+train-08254,I was needing you to see if the exchange rate is correct from when i got cash,false,test
+train-08263,I exchanged cash when traveling and the rate was incorrect.,false,calibrate
+train-08264,what is the exchange rate when i get cash,false,test
+train-08269,My exchange rate is wrong when I get cash.,false,test
+train-08277,I'm unhappy with the exchange rate your cash transactions.,false,calibrate
+train-08281,I wasn't applied the correct exchange rate when getting cash,false,test
+train-08283,Can I withdraw money in my hometown currency while on holiday without any additional fees?,false,calibrate
+train-08291,how come when i got cash the exchange rate was different than it should be,false,calibrate
+train-08292,My rate is not right when I used my card in a different country's money.,false,test
+train-08296,Can I make a withdraw in my home currency at an ATM? I'm on vacation and am a bit worried because I don't have cash with me. Is it possible to withdraw here without any additional costs or fees?,false,calibrate
+train-08306,what is the exchange rate for foreign ATMs,false,test
+train-08314,"When I received my money, it was not in the correct amount. The exchange rate was not what it should have been.",false,test
+train-08317,I withdraw money abroad but I didn't get the right amount.,false,calibrate
+train-08326,I thought I was going to receive more currency?,false,test
+train-08327,While on vacation I used an ATM to get cash and was overcharged. These charges are ridiculous and had I known about them I would have never used it.,false,test
+train-08328,What is wrong with the exchange rate? This should have been a much higher amount of cash for that to apply.,false,calibrate
+train-08333,what are the exchange rates for foreign currency ATMs,false,test
+train-08337,"On my last trip, I received the incorrect exchange rate.",false,calibrate
+train-08340,Whats wrong with my currency exchange?,false,calibrate
+train-08342,The exchange rate for my cash withdrawal was incorrect,false,calibrate
+train-08354,The rate applied to my foreign currency at an ATM was incorrect.,false,calibrate
+train-08355,I tried to use the ATM with foreign currency. The conversion rate applied was wrong.,false,calibrate
+train-08375,I need a disposable virtual card. Please tell me how to order one.,false,test
+train-08379,Can you tell me about these disposable virtual cards?,false,calibrate
+train-08381,can i get a virtual card online,false,test
+train-08382,How do I request a disposable virtual card?,false,calibrate
+train-08385,Who can purchase a disposable virtual card?,false,calibrate
+train-08387,What is the function of the disposable cards?,false,test
+train-08388,Do I need a disposable card?,false,test
+train-08391,how do I get a disposable virtual card?,false,test
+train-08407,Please can i get a disposable virtual card as well?,false,test
+train-08409,Where do I get a disposable card,false,calibrate
+train-08413,I need to get a disposable virtual card?,false,test
+train-08421,What is the procedure for depositing a virtual card,false,calibrate
+train-08424,Are there any disposable virtual cards?,false,test
+train-08426,How would I use a disposable card?,false,test
+train-08427,How do I order a disposable virtual card?,false,test
+train-08440,Can you tell me what the disposable cards are used for?,false,test
+train-08445,Can you tell me where I can order a disposable virtual card?,false,test
+train-08451,Please explain how disposable virtual card work.,false,test
+train-08452,I'm not sure how disposable virtual cards work. Please help.,false,calibrate
+train-08466,I have heard about these disposable virtual cards but don't understand how they work.,false,calibrate
+train-08479,My credit card was declined for top-up. Can you see if there is enough funds in my account?,false,calibrate
+train-08498,I don't think that my top-up worked.,false,calibrate
+train-08506,I need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or let me know if you have any alternatives,false,calibrate
+train-08509,How can correct Top up with the app to work correctly?,false,calibrate
+train-08514,My credit card seems to have been declined for top up. Why is it not going through? Can you tell me what's going on?,false,test
+train-08516,My top-up never worked,false,test
+train-08518,I topped up my card but the app rejected it.,false,calibrate
+train-08523,My credit card was just denied for top up! Can you tell me why this happened and what's going on?,false,calibrate
+train-08525,My top up has failed,false,test
+train-08535,My credit card got declined for top up! What's going on? Can you check on why it didn't go through?,false,test
+train-08544,"I desperately need to top-up my card, so why is it being declined? Can you solve this for me? I need to use my card immediately!",false,test
+train-08549,I am having problems with a top-up.,false,calibrate
+train-08550,What's the problem? My card keeps getting declined for top up. I need to know what is going on.,false,calibrate
+train-08563,Top up did not work on the app.,false,calibrate
+train-08573,Why did my top-up not work?,false,calibrate
+train-08576,Can you tell me why my credit card was declined while trying to top-up?,false,test
+train-08582,Problems with my top up,false,calibrate
+train-08595,I was trying to top-up and my credit card was declined. Can you tell me why?,false,calibrate
+train-08604,Why did my top-up fail?,false,calibrate
+train-08611,My top-up failed to go through.,false,test
+train-08613,help my money isnt showing up,false,test
+train-08614,how do i see what i transferred,false,calibrate
+train-08620,Why is my balance the same after a transfer?,false,calibrate
+train-08639,when does my balance update for a transfer,false,calibrate
+train-08649,Where is my money that I transfered?!,false,test
+train-08651,Why can't I see a transfer to my account?,false,test
+train-08666,How long does it take for a transfer to post,false,calibrate
+train-08673,I made a transfer but my balance hasn't been updated,false,calibrate
+train-08683,"I made a bank transfer earlier from my UK account.  I don't see it yet, can you check the status?",false,calibrate
+train-08692,I have transferred some money but the balance hasn't changed,false,calibrate
+train-08696,After transfering some money my balance hasn't changed.,false,test
+train-08699,When will my transfer come through?,false,test
+train-08700,I haven't yet received money that I transferred,false,test
+train-08702,How long does a bank transfer take to show up in available funds?,false,test
+train-08706,I don't see any change in my balance.,false,test
+train-08712,"Hi. A couple hours ago I make a transfer from my UK bank account, but it hasn't shown up. Please, would you see what the delay is?",false,calibrate
+train-08713,Why hasn't my money transfer showed up yet?,false,calibrate
+train-08714,My transfer to my account is missing.,false,calibrate
+train-08719,When does a UK transfer show up?,false,test
+train-08725,"Transferred to account is not successful, help please?",false,test
+train-08726,My transfer is pending too long.,false,test
+train-08728,"How long does an international transfer take? I made the transfer from France 2 days ago, but it is not showing up in my bank yet.",false,test
+train-08729,My account balance has not updated to reflect my recent transfer.,false,calibrate
+train-08732,How long does it take for money to transfer?,false,test
+train-08746,Good afternoon. I made a transfer from my UK bank account.  I haven't seen anything on the account in the pass few hours. Please check the account to make sure everything is fine.,false,test
+train-08747,I did a bank transfer and my balance isn't current.,false,calibrate
+train-08756,What's the normal time frame for a transfer from a UK account? After just making a transfer it doesn't appear at all. I need to know if things went okay.,false,calibrate
+train-08768,The funds I transferred are not in my account,false,test
+train-08776,Why wasn't my bank balance updated?,false,test
+train-08785,I didn't withdraw the amount of cash that is showing up in the app.,true,test
+train-08788,"Someone has a copy of my card !! I definitely still have it here but someone just made a 500£ cash withdrawal, HELP!",true,calibrate
+train-08798,There is a withdrawal on my account I didn't make.,true,calibrate
+train-08800,I just lost my wallet and I think someone is using my card to withdraw my money. Can you please cancel or freeze my card?!!,true,calibrate
+train-08805,I have a cash withdrawal on my statement that I am unsure of.,true,calibrate
+train-08809,Somebody stole my wallet and is using my card! Can you do something so they can't keep taking my money?,true,test
+train-08810,"Help! I think someone has a copy of my card - I still have my card, but a five hundred pound cash withdrawal that I didn't authorize is shown on my account.",true,test
+train-08823,I saw there is a cash withdrawal from my account via the app which I did not complete.,true,calibrate
+train-08854,I think there's been an unauthorized cash withdrawal from my account.,true,calibrate
+train-08855,What do I do if I see a cash withdrawal on my account that I don't remember making?,true,test
+train-08859,I believe my card has been compromised because of a strange withdrawal,true,test
+train-08869,"In the app, I see a withdrawal I didn't make.",true,calibrate
+train-08881,The app shows a withdrawal that I did not make or authorize.,true,test
+train-08882,"Money was taken out without my consent,",true,test
+train-08883,I don't recognize this withdrawal on my statement,true,calibrate
+train-08887,Help!  The app says I took out cash but I didn't!,true,test
+train-08888,"Hello, Just now i got to know withdrawal of money from of my account. As someone used my card to withdraw amount in any odd remote area. Since i have not been in that area, please freeze my card immediately.",true,test
+train-08891,I see an unauthorized withdraw.,true,calibrate
+train-08898,My wallet got stolen a couple hours ago and now I've seen there already is a withdrawal. Help this is absolutely urgent I don't want to loose more money,true,calibrate
+train-08927,There is a cash withdrawl I don't remember.,true,calibrate
+train-08936,The app is showing mt withdrawals that aren't  mine.,true,calibrate
+train-08943,Some cash I didn't get shows in my app,true,calibrate
+train-08961,How much extra will I be charged for exchanging foreign currency?,false,calibrate
+train-08969,Are there any discounts in exchanging currencies frequently?,false,calibrate
+train-08974,Are there any discounts for frequent currency exchanges?,false,calibrate
+train-08975,how much do I have to pay for exchange of currency?,false,test
+train-08976,I need to exchange foreign currency will i be charged?,false,test
+train-08979,How much do I have to pay to accept an international transfer?,false,calibrate
+train-08987,My currencies needed to be exchanged often and I was wondering if there were any discounts available for this?,false,test
+train-08988,is there a frequent currency discount?,false,test
+train-08998,"I've been to several different countries, can I exchange the cash with a discount for a large transaction?",false,test
+train-08999,What do you charge for an exchange fee?,false,calibrate
+train-09020,What fee will be charged for exchanges?,false,calibrate
+train-09028,"If I exchange currencies frequently, is there a discount?",false,calibrate
+train-09034,Please provide currency exchange rates,false,test
+train-09038,Are currency exchanges free?,false,calibrate
+train-09052,are there any exchange fees,false,calibrate
+train-09061,Is there a discount for multiple currency exchanges?,false,calibrate
+train-09073,Does it cost money to top up?,false,calibrate
+train-09084,Does it cost to add money to my card?,false,calibrate
+train-09099,Is there a fee for european bank cards?,false,test
+train-09108,Is there a fee to top up a US card using a debit or credit card?,false,calibrate
+train-09120,how should i add money to my card,false,test
+train-09125,Is USD free to top up with a US card?,false,calibrate
+train-09135,Is there a fee for topping off a US card?,false,test
+train-09144,Is there a fee for topping up by charge card?,false,calibrate
+train-09145,Are there any charges for top ups?,false,test
+train-09146,What are the top-up fees for my card?,false,test
+train-09155,Is there a charge for top-ups?,false,test
+train-09158,Will I be charged a fee for topping up using a European card?,false,calibrate
+train-09169,Will I be charged for adding money using an international card?,false,calibrate
+train-09183,I tried activating my plug-in and it didn't piece of work,false,calibrate
+train-09185,Can someone assist me with activating my card?,false,calibrate
+train-09191,"I just got my new card, how do I activate it?",false,test
+train-09192,Can I have my card activated?,false,test
+train-09193,i cant seem to activate card,false,test
+train-09197,Activate my card,false,test
+train-09199,Is my card activated?,false,test
+train-09208,What needs to be done to activate and use a card?,false,test
+train-09217,How do I turn on my new card?,false,calibrate
+train-09224,"Hi, would you please activate my card?",false,test
+train-09227,I need my card activated.,false,test
+train-09233,What do I need to do for the card activation?,false,test
+train-09234,"I am unable to activate my card, it won't let me.",false,test
+train-09238,What do I do to activate?,false,calibrate
+train-09245,How can I activate the new card i got?,false,calibrate
+train-09247,How do I activate a card?,false,calibrate
+train-09254,Tell me what I need to do to activate my card.,false,test
+train-09281,My new card needs activating.,false,test
+train-09283,Do you know the process how to activate my card?,false,calibrate
+train-09284,How can i make my card active?,false,test
+train-09291,What is the process for activating my card and using it?,false,calibrate
+train-09294,What do I do to activate my new card?,false,calibrate
+train-09295,I just got a new card how do I get it to start working?,false,calibrate
+train-09305,Card activation is not working. What do i do?,false,calibrate
+train-09308,"I want to activate my card, how do I do it?",false,test
+train-09320,"The activation process did not work, please help?",false,test
+train-09324,How do I activate my new card,false,test
+train-09328,Where do I go to activate my card?,false,test
+train-09332,i cannot seem to activate card,false,calibrate
+train-09334,"My new card has arrived, what's the activation procedure?",false,calibrate
+train-09335,How can my new card be renewed?,false,test
+train-09339,Why have I been charged a fee for cash withdrawal?,false,test
+train-09349,I was charged for getting cash.,false,test
+train-09352,Why was there a fee for my cash withdrawal?,false,calibrate
+train-09359,Since when do you charge to make a withdrawal? I've always done it for free. So how much is it now?,false,calibrate
+train-09366,Why have I been charged for pulling cash out of my own account?,false,test
+train-09374,Could you explain your rules for ATM fees?,false,calibrate
+train-09393,I thought it was free to make a withdrawal. So how much does it cost now?,false,calibrate
+train-09394,I just had a look at my statement. Why have I been changed for using the ATM?,false,test
+train-09398,"I hate this ATM, it charged me an extra fee, Why did it charge?",false,calibrate
+train-09417,Will I be charged for a cash withdrawal?,false,calibrate
+train-09434,Why am I being charge a fee when using an ATM?,false,test
+train-09435,I was under the impression ATM cash withdrawals were free. Why was I suddenly charged for my most recent ATM transaction?,false,test
+train-09448,Since when were there charges for taking out cash from my account? It's always been free for me to do this before.  How much are the charges going to be?,false,calibrate
+train-09450,There was an extra fee on my account when I got cash.,false,calibrate
+train-09451,"While getting cash, I was charged a fee.",false,test
+train-09456,Anytime I've made an ATM withdrawal before it has always been free. I now say that I have been charged for my most recent ATM withdrawal. What's going on here?,false,calibrate
+train-09458,I saw a fee on my receipt from withdrawing money while shopping earlier.  Is there supposed to be a fee for this type of transaction?,false,test
+train-09466,Why was I charged when taking out money?,false,test
+train-09475,Why is there a fee for cash withdrawal?,false,test
+train-09479,Why was I charged a fee on a cash withdrawal?,false,calibrate
+train-09481,"Why did I get charged a fee, I thought it was free?",false,test
+train-09484,Why do I have a charge for an ATM withdrawal? I thought these were free?,false,test
+train-09486,I used my card the other day to get cash from an ATM and was charged an extra fee. I don't understand why I am being charged a fee all of a sudden. I thought it was free to withdraw from an ATM?,false,test
+train-09492,Why did you charge me for taking out cash?,false,test
+train-09496,What is the extra fee I was charged when using an ATM?,false,test
+train-09498,Why did you charge me extra when I withdrew cash?,false,test
+train-09505,Why was I charged a fee for my withdrawal?,false,test
+train-09509,"I withdrew money and got a fee, please explain",false,test
+train-09515,Are there any express fees if i want my new card faster?,false,calibrate
+train-09520,"Need a new card, mine is expiring.",false,calibrate
+train-09522,My card expires next week. How do I get a new one?,false,test
+train-09527,My card is about to expire.  How do I get a new card?,false,test
+train-09542,Where can I have a new bank card sent to China?,false,test
+train-09543,I'm in China and need a new card. Please help.,false,test
+train-09546,What is the procedure for an expired card?,false,calibrate
+train-09556,Can I wait for you to send me a new card when mine's about to expire?,false,calibrate
+train-09558,How do I order a new card? The current one is about to expire.,false,calibrate
+train-09567,"My card is expiring soon, How do I order a new card?",false,calibrate
+train-09569,When my card expires what is the cost of a replacement and how fast?,false,calibrate
+train-09571,Do I need to order a new card if mine is expiring?,false,calibrate
+train-09582,"My card expires soon, will you send me one automatically?",false,calibrate
+train-09589,How do I replace my card before it expires next month?,false,test
+train-09604,How do I go about ordering a new bank card?,false,calibrate
+train-09609,Do I need to re-apply to order a new card when my old one's about to expire?,false,test
+train-09613,Can I order a new card?  Mine is about to expire.,false,test
+train-09618,My card is almost going to expire.,false,calibrate
+train-09623,Will you send me a new card in China?,false,test
+train-09624,What do I do about my expired card?,false,test
+train-09625,Can I have a new card shipped to China?,false,test
+train-09627,"My card's expiration is approaching, how do I replace it.",false,calibrate
+train-09635,What do I do when I get close to the expiration date of my card?,false,calibrate
+train-09649,I do I top up from my Apple Watch?,false,test
+train-09651,How do I go about topping up with Google Pay?,false,test
+train-09653,Google play top up help?,false,test
+train-09657,Can I use my apple watch to top-up?,false,test
+train-09664,Can I add funds directly from my Apple Watch?,false,test
+train-09667,"In regards to top-ups, can I do them via Google Pay?",false,test
+train-09683,Does Google Pay offer a top up option?,false,test
+train-09686,is apple pay a top up service?,false,calibrate
+train-09693,how do I get top up to work for my card,false,calibrate
+train-09701,what can I do if I got my American Express in Apple Bay but top up is not working?,false,test
+train-09702,Top up is not working even though I have my AMEX in apple pay.,false,calibrate
+train-09710,Why isn't my google pay top up working?,false,test
+train-09711,Is it possible for me to top up with Google Pay?,false,test
+train-09714,How do i top up my google pay?,false,test
+train-09721,Can I top up my account with Google Pay?,false,calibrate
+train-09738,What should I do to top up using my Apple Watch?,false,test
+train-09742,how do i setup my apple pay,false,test
+train-09745,How to activate Google Pay for top up?,false,test
+train-09748,How can I get my Google pay top up to work?,false,calibrate
+train-09749,Google pay top up not working.,false,test
+train-09756,"i have been trying to add money with apple pay but it wont work, why?",false,calibrate
+train-09757,Google Pay isn't working. What is wrong?,false,calibrate
+train-09758,Google Pay won't let me top up.,false,calibrate
+train-09759,"Apple pay is not accepting my American Express card, can you assist me with this problem?",false,test
+train-09760,"I got my American Express in Apple Pay, why is top up not working correctly?",false,test
+train-09762,Can I use google play as my primary app to Top up?,false,calibrate
+train-09764,I'm trying to use my Apple Watch to top up my google pay. Do I need a special app?,false,calibrate
+train-09769,Is it possible to use my apple watch for topping up?,false,calibrate
+train-09772,I need to verify my identity. How do I do that?,false,test
+train-09777,What am I going to need in order to verify my identity?,false,calibrate
+train-09779,How and where can I find the identity checks?,false,test
+train-09786,What documents do I need to validate my identity?,false,test
+train-09791,What proof of identification is needed?,false,test
+train-09792,How do I perform identity checks?,false,calibrate
+train-09815,If I don't have all my documents can they still verify my identity?,false,calibrate
+train-09820,Let me know what the steps for the identity checks are,false,calibrate
+train-09823,What needs to be provided for identity verification?,false,calibrate
+train-09828,How do I fill out the identity check?,false,calibrate
+train-09830,can i verify my identity i the app,false,test
+train-09831,What has to be done to verify my identity?,false,calibrate
+train-09836,Explain how to verify my identity?,false,test
+train-09846,Which documents do I need for this identity check?,false,test
+train-09847,What can I use to verify my identity?,false,calibrate
+train-09848,What all is needed for the identity verification?,false,calibrate
+train-09870,"For the identity check, what kind of documents do I need to have?",false,calibrate
+train-09872,What is necessary for the identity verification?,false,calibrate
+train-09884,Can I get a card even though I live in the US,false,test
+train-09902,Where are you present globally?,false,test
+train-09904,Which countries are supported,false,calibrate
+train-09906,Is it possible to get one of your cards in the European Union?,false,test
+train-09908,"Although I am not located in the UK area, may i still receive a card?",false,calibrate
+train-09915,In which countries does your app work,false,test
+train-09922,Can you tell me what countries you offer support for?,false,calibrate
+train-09923,Can I use it outside of Europe?,false,test
+train-09931,What are the countries you have offices in?,false,test
+train-09933,Will my new card work outside of the EU?,false,calibrate
+train-09952,How many countries do you work in?,false,calibrate
+train-09957,What countries have access to this service.,false,test
+train-09962,"If I don't live in the UK, can I still get a card?",false,calibrate
+train-09967,Can I have a card even if I am not living in the UK?,false,test
+train-09968,You operate in which countries?,false,calibrate
+train-09985,"I need to get a card, but I live in the US.",false,test
+train-09989,"I want a card, but I'm not in the UK- can I get one still?",false,test
