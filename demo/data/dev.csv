@@ -1,0 +1,101 @@
+id,text,label,split
+train-00009,I ordered my card but it still isn't here,false,calibrate
+train-00215,"I found my card, am I able to put it back into the app?",false,calibrate
+train-00278,"I got a card, how do I get it in the app?",false,calibrate
+train-00298,I would like to know how exchange rates are calculated when transferring funds.,false,calibrate
+train-00439,What if there is an error on the exchange rate?,false,calibrate
+train-00799,I didn't receive my money earlier and it says the transaction is still in progress. Can you fix it?,false,calibrate
+train-01133,How do i set up auto top-up?,false,calibrate
+train-01136,can you top up your account automatically,false,calibrate
+train-01291,Why is my physical card not working?,false,calibrate
+train-01297,What do I do now that I can't use this card?,false,calibrate
+train-01637,How many years old do I have to be?,false,calibrate
+train-01651,What are the age limits for your service?,false,calibrate
+train-01959,Why hasnt my top up gone through yet?? I thought it was suppose to be instant? Am I wrong? Why is it still pending?,false,calibrate
+train-02543,I bought something with my card and I was charged a fee,false,calibrate
+train-02660,Is it normal to get charged extra when i use my card?,false,calibrate
+train-02888,How can I top up my account and which currency can I use?,false,calibrate
+train-03142,What places accept my card?,false,calibrate
+train-03359,How do I see my updated balance after I make a cheque or cash deposit?,false,calibrate
+train-03485,Help! In the app there is a payment that I don't remember.,true,calibrate
+train-03515,There are a couple of payments with my card shown in the app that in reality I didn't make. Maybe someone has access to my card?Can you check whats the issue ?,true,calibrate
+train-03518,Why is there a random payment in my statement?,true,calibrate
+train-03522,I'm noticing a payment/purchase at a company that I don't recognise.,true,calibrate
+train-03523,There seems to be a couple of payments listed in the app I know weren't made by me. Is there a possibility someone has access to my card? Can you find out what's going on?,true,calibrate
+train-03534,I have a payment in my statement that is off,true,calibrate
+train-03561,The app is showing a payment I never made.,true,calibrate
+train-03562,I checked the app and there is a payment that I don't recognize.,true,calibrate
+train-03615,how do i dispute a payment I didnt make,true,calibrate
+train-03628,Why is there an unknown card payment?,true,calibrate
+train-03641,There's a payment in the app that I didn't authorize.,true,calibrate
+train-04139,What card types can I choose from?,false,calibrate
+train-04175,Visa and Mastercard can both be received from you?,false,calibrate
+train-04332,I topped up my account but the money isn't there now.,false,calibrate
+train-04412,I need more than one disposable card,false,calibrate
+train-04462,I don't recognize some transactions.  Is someone else using it?,true,calibrate
+train-04466,I think someone else is using my card.,true,calibrate
+train-04477,Someone has been using my card. There are unfamiliar transactions on there. Can you freeze the card to keep this from happening?,true,calibrate
+train-04478,What can I do if my card details where stolen from my car? I think they used my card to buy gas.,true,calibrate
+train-04488,My card has been compromised. I see a bunch of online shopping charges that I didn't make. I need to freeze it immediately.,true,calibrate
+train-04498,What should I do if someone else used my card?,true,calibrate
+train-04652,"A few weeks ago, a strange transaction was made on my account by a seller I don't know. I am quite sure I didn't do it and will like for you to check it for me.",true,calibrate
+train-04654,There is a mysterious debit transaction on my statement,true,calibrate
+train-04661,There was a charge made on my card from a couple weeks ago and I don't remember making the purchase. Nor do I remember the company itself. Can we trace this at all to confirm if I did it or not?,true,calibrate
+train-04662,There is a direct debit payment I don't recognize.,true,calibrate
+train-04666,I don't recognize the direct debit payment on my account.,true,calibrate
+train-04684,"If I found an error in my account for a transaction I didn't make, how long to I have to dispute it?",true,calibrate
+train-04689,How can I dispute a direct debit transaction?,true,calibrate
+train-04696,I see a direct debit that isn't mine? How can I get my money back?,true,calibrate
+train-04704,I think I am a victim of fraud.  I noticed there was a charge on my account that I didn't do because I haven't touched my card today.  Can you please reverse the charge and refund my money?,true,calibrate
+train-04709,How do I dispute a direct debit on my account?,true,calibrate
+train-04719,There is a debit paymet that I don't recognize.,true,calibrate
+train-04745,I have gone through my statements and noticed there is a large payment that I did not make. Can i still dispute the payment? its been a while,true,calibrate
+train-04751,Please help me regarding a direct debit in the app that I don't recognize.,true,calibrate
+train-04762,How do I dispute a direct debit that I didn't do?,true,calibrate
+train-04767,There is a payment showing that I know I didn't make. I didn't use my card that day and I'm sure of it. Can you please cancel that transaction and return my money? Thankyou,true,calibrate
+train-04774,There is a payment in my app that I did not make.  I have not used that card all day  Please reimburse my money.,true,calibrate
+train-04780,In the app I see a direct debit that I don't recognize.,true,calibrate
+train-04784,"There is a direct debit charge that I don't recognize, what can I do?",true,calibrate
+train-04788,I see a direct debit transaction in the app that is not mine,true,calibrate
+train-04806,I see a direct debit that I didn't authorize,true,calibrate
+train-04985,"I tried to get money out of an ATM in Notting Hill earlier, but it didn't work. Is my card actually working? It's the first time I tried using it",false,calibrate
+train-05032,The atm wouldn't give out cash,false,calibrate
+train-05235,Why hasn't payment gone through yet?,false,calibrate
+train-05402,I have an incorrect charge and would like a refund.,false,calibrate
+train-05491,How can I go about getting a refund?,false,calibrate
+train-06202,I need to terminate my account immediately.,false,calibrate
+train-06454,Is there a reason to why I was charged twice for a transaction?,false,calibrate
+train-06691,How long will it take to transfer from europe?,false,calibrate
+train-06733,I made a payment and it was reverted and wanted to know why?,false,calibrate
+train-06843,"I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?",false,calibrate
+train-07023,Why am I not allowed to add a certain beneficiary?,false,calibrate
+train-07275,Why was I charged a fee to transfer money?,false,calibrate
+train-07417,Can my job deposit my wages directly into the account.,false,calibrate
+train-07445,I tried to make a transfer but it failed. will you tell me why?,false,calibrate
+train-07491,Why do my transfers keep failing?,false,calibrate
+train-08022,Do you accept cash?,false,calibrate
+train-08161,I would like to have a physical card to carry around and use. How can I get one?,false,calibrate
+train-08453,How do I use the disposable cards?,false,calibrate
+train-08493,My top up is giving me problems. What is wrong with it?,false,calibrate
+train-08640,There is a transfer not showing on my account.,false,calibrate
+train-08693,The balance does not appear to have updated.,false,calibrate
+train-08754,Help me find the transfer that I did.,false,calibrate
+train-08791,"Someone has a copy of my card. I have my card with me, but someone just made a 500£ cash withdrawal. Help me.",true,calibrate
+train-08796,My wallet was taken and I see that someone is using my card!   Please help me!,true,calibrate
+train-08820,My wallet was just stolen and I see my account already has a withdrawal. Can you please help me.,true,calibrate
+train-08822,There is a cash withdrawal from an ATM listed but I don't remember making this withdrawal.,true,calibrate
+train-08825,What is this cash withdrawal on my statement?,true,calibrate
+train-08829,I see cash in my app but I did not get it.,true,calibrate
+train-08833,I got a strange cash withdrawal in my statement,true,calibrate
+train-08845,I see a cash withdrawal in the app that I did not do.,true,calibrate
+train-08865,There is a cash withdrawal in my account that isn't mine.,true,calibrate
+train-08870,"There are incorrect charges on my account, there was a WD that was made by someone else.  I still have my card though.",true,calibrate
+train-08889,There has a recent suspicious withdrawal on my bank account. Is it possible to freeze my card?,true,calibrate
+train-08911,The app says I made a cash withdrawal that I didn't make,true,calibrate
+train-08919,Why is my app showing me taking money that I did not take out?,true,calibrate
+train-09152,What do I need to know about topping up?,false,calibrate
+train-09510,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,false,calibrate
+train-09566,My card is about to expire.  How do I order another?,false,calibrate
+train-09783,How recent do my documents need to be for verification?,false,calibrate
+train-09986,I am not in the UK can i get a card?,false,calibrate
+train-09993,can I use it all over the world?,false,calibrate

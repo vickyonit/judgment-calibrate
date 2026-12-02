@@ -1,0 +1,25 @@
+# Wording revision 0 (before the dev run). Revisions after the dev run are logged in demo/analysis-plan.md.
+[question]
+type = "noul"
+name = "reports_unauthorized"
+instructions = "Is the customer saying that money was taken from their account, or that their card or account was used or accessed, without their knowledge or permission?"
+
+[question.criteria]
+true = "The customer reports a payment, withdrawal or direct debit they did not make or authorise, or says their card or account details have been compromised or used by someone else."
+false = "Anything else, including lost cards, failed or pending payments, fees, exchange rates, refunds and general questions."
+
+[provider]
+name = "jev"
+model = "jev-1.14.0"
+base_url = "https://api.typesafe.ai/v1/systemone"
+api_key_env = "TYPESAFE_API_KEY"
+
+[costs]
+miss = 15
+false_alarm = 1
+
+[run]
+concurrency = 8
+max_spend_usd = 0.5
+total_cap_usd = 1.0
+seed = 20261202
